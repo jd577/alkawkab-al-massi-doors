@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jd577.github.io/alkawkab-al-massi-doors/sitemap.xml
