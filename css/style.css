@@ -403,6 +403,37 @@ button {
   letter-spacing: -0.025em;
 }
 
+.hero__business-info {
+  display: grid;
+  justify-items: start;
+  gap: 0.2rem;
+  margin-top: 0.7rem;
+}
+
+.hero__address {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  color: var(--gold-light);
+  font-size: 0.92rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-decoration: underline;
+  text-decoration-color: rgba(221, 190, 124, 0.65);
+  text-underline-offset: 3px;
+}
+
+.hero__address:hover {
+  color: #fff;
+}
+
+.hero__service-line {
+  margin: 0;
+  color: rgba(247, 243, 234, 0.8);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
 .hero__text > p {
   max-width: 35rem;
   margin: 0;
@@ -587,6 +618,14 @@ button {
   letter-spacing: 0.03em;
 }
 
+.product-card__size {
+  margin: -0.25rem 0 0.7rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
 .product-card__description {
   flex: 1;
   margin: 0 0 1.25rem;
@@ -622,6 +661,18 @@ button {
   color: var(--navy);
   font-weight: 700;
   text-underline-offset: 3px;
+}
+
+.map-link {
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 164, 92, 0.8);
+  text-underline-offset: 3px;
+}
+
+.site-footer .map-link {
+  color: var(--cream);
 }
 
 .special-offer-section {
@@ -1074,6 +1125,13 @@ button {
   color: var(--navy);
   font-size: clamp(1.7rem, 3vw, 2.2rem);
   line-height: 1.2;
+}
+
+.dialog__size {
+  margin: -0.55rem 0 0.9rem !important;
+  color: var(--muted);
+  font-size: 0.84rem !important;
+  font-weight: 700;
 }
 
 .dialog__price {

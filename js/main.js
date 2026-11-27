@@ -119,8 +119,8 @@
     image.alt = product.alt;
     image.loading = 'lazy';
     image.decoding = 'async';
-    image.width = 800;
-    image.height = 1000;
+    image.width = product.imageWidth || 800;
+    image.height = product.imageHeight || 1000;
     media.appendChild(image);
 
     var tag = document.createElement('span');
@@ -140,6 +140,11 @@
     price.className = 'product-card__price';
     price.textContent = product.price + (product.priceNote ? ' ' + product.priceNote : '');
     body.appendChild(price);
+
+    var size = document.createElement('p');
+    size.className = 'product-card__size';
+    size.textContent = 'Size: ' + product.size;
+    body.appendChild(size);
 
     var description = document.createElement('p');
     description.className = 'product-card__description';
@@ -201,6 +206,7 @@
     var image = document.getElementById('dialog-image');
     var title = document.getElementById('dialog-title');
     var price = document.getElementById('dialog-price');
+    var size = document.getElementById('dialog-size');
     var description = document.getElementById('dialog-description');
     var inquiry = document.getElementById('dialog-inquiry');
     var quote = document.getElementById('dialog-quote');
@@ -214,6 +220,9 @@
       image.alt = product.alt;
       title.textContent = product.name;
       price.textContent = product.price + (product.priceNote ? ' ' + product.priceNote : '');
+      if (size) {
+        size.textContent = 'Size: ' + product.size;
+      }
       description.textContent = product.description;
       inquiry.href = buildWhatsAppUrl(product.inquiryMessage);
       quote.href = 'contact.html';

@@ -1,6 +1,6 @@
 # Al Kawkab Al Massi Doors — Website
 
-A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. It is currently deployed at `https://jd577.github.io/alkawkab-al-massi-doors/` and can also be prepared for the custom domain `alkawkabalmassidoors.com`. This update adds the supplied shop address and offer, full uncropped product-photo display, Contact Us quote routing, Gmail compose links, and separate WhatsApp inquiry actions.
+A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. The previously published version is live at `https://jd577.github.io/alkawkab-al-massi-doors/`. This ZIP contains the next requested update; it is not published until you copy it into the existing repository and push it. The custom domain is inactive, so the package has no `CNAME` file.
 
 **Official contact details used throughout the site**
 
@@ -8,7 +8,7 @@ A responsive, static business website built with HTML5, CSS3 and vanilla JavaScr
 - WhatsApp: `+971 58 236 0038`
 - WhatsApp link: `https://wa.me/971582360038`
 - Shop address: `Shop 13B, Union Mall, Sharjah`
-- Special offer: free site visit for measurements and free door handles
+- Special offer: Free site visit for measurements + free door handles
 - Currency: AED
 - Language: English
 - Target market: United Arab Emirates
@@ -23,7 +23,7 @@ No other email address or phone number is used. The shop address above is the on
 alkawkab-al-massi-doors/
 ├── index.html                  Home page
 ├── about.html                  About Us page
-├── doors.html                  Eight-product catalogue
+├── doors.html                  Nine-product catalogue
 ├── contact.html                Contact page and inquiry form
 │
 ├── css/
@@ -41,7 +41,7 @@ alkawkab-al-massi-doors/
 │   │   └── logo-emblem.jpg               Cropped emblem (favicon source)
 │   ├── icons/
 │   │   └── apple-touch-icon.png
-│   └── images/doors/           The eight original product photographs
+│   └── images/doors/           Original door photographs, including your new main-gate photo
 │
 ├── favicon.ico                 Generated from the original logo emblem
 ├── robots.txt
@@ -101,6 +101,7 @@ Recommended filenames are already in use:
 | File | Product |
 |---|---|
 | `assets/images/doors/cast-aluminum-door.jpg` | Cast Aluminum Door |
+| `assets/images/doors/aluminum-main-gate.jpg` | Aluminum Main Gate — photo supplied by you |
 | `assets/images/doors/wpc-simple-door.jpg` | WPC Doors (Simple) |
 | `assets/images/doors/wpc-long-sheet-door.jpg` | WPC Doors (Long Sheet Both Sides) |
 | `assets/images/doors/simple-aluminum-door.jpg` | Simple Aluminum Door |
@@ -154,7 +155,7 @@ price: 'AED 1,200',
 priceNote: 'per square meter',
 ```
 
-Leave `priceNote` as an empty string (`''`) for products that are not priced per square meter. Only the **Cast Aluminum Door** currently has `per square meter` in its price label.
+Leave `priceNote` as an empty string (`''`) for products that are not priced per square meter. The existing product prices remain unchanged; only the **Cast Aluminum Door** is priced per square meter. The new **Aluminum Main Gate** is shown as `Price on request` because no AED amount was supplied.
 
 The hero caption on `index.html` also shows the cast-aluminum price, so update that line too if the price changes:
 
@@ -191,7 +192,7 @@ Use the international format **without** `+`, spaces or brackets in `https://wa.
 
 ### Business name / domain
 
-These appear in page titles, meta tags, the logo alt text, structured data, `robots.txt`, `sitemap.xml` and `QA_TEST_REPORT.md`. When a custom domain is enabled, they also appear in `CNAME`.
+These appear in page titles, meta tags, the logo alt text, structured data, `robots.txt`, `sitemap.xml` and `QA_TEST_REPORT.md`. Canonical links currently use the GitHub Pages URL; no `CNAME` is included.
 
 ---
 
@@ -234,130 +235,44 @@ Nothing is stored in a database or sent automatically. The page never shows a fa
 
 ---
 
-## 10. Upload the project to GitHub
+## 10. Publish these changes to the existing GitHub repository
 
-1. Create a GitHub account if you do not have one.
-2. Create a new public repository, for example `alkawkab-al-massi-doors`.
-3. On your computer, unzip/extract this project folder.
-4. In a terminal, run:
+The active repository is `https://github.com/jd577/alkawkab-al-massi-doors` on branch `main`. The existing Pages site is `https://jd577.github.io/alkawkab-al-massi-doors/`.
 
-```bash
-cd alkawkab-al-massi-doors
-git init
-git add .
-git commit -m "Initial website"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/alkawkab-al-massi-doors.git
-git push -u origin main
-```
-
-Replace `YOUR-USERNAME` with your real GitHub username.
-
-You can also upload the files through the GitHub web interface: **Add file → Upload files**. Make sure the folder structure is preserved and that all files are at the repository root, not inside an extra nested folder.
-
----
-
-## 11. Enable GitHub Pages
-
-1. In your repository, open **Settings**.
-2. In the left sidebar, click **Pages**.
-3. Under **Build and deployment**:
-   - Source: **Deploy from a branch**
-   - Branch: **main**
-   - Folder: **/ (root)**
-4. Click **Save**.
-5. Wait a few minutes, then confirm GitHub shows a published site URL.
-
-For the current GitHub-only deployment, the `CNAME` file is intentionally omitted. To use a custom domain later, recreate `CNAME` in the repository root (or add it in GitHub Pages settings).
-
-### Publish a later update to the existing repository
-
-1. Copy the updated website files over the existing repository folder. Keep the hidden `.git` folder; do not delete it.
-2. In a terminal opened in the repository folder, run:
+1. Extract the ZIP into the folder above your existing `alkawkab-al-massi-doors` repository folder, then replace the website files. Keep the hidden `.git` folder and do not add a `CNAME` file.
+2. Open PowerShell in the repository folder and run:
 
 ```powershell
 git add .
-git commit -m "Update website"
+git commit -m "Update door catalogue and location"
 git push
 ```
 
-3. Wait for GitHub Pages to finish publishing, then refresh the live website.
+3. Wait for the GitHub Pages deployment to finish, then refresh the website. The update in this ZIP remains unpublished until the push succeeds.
+
+GitHub Pages is already configured for this repository; do not create a new repository or change Pages settings for this update.
 
 ---
 
-## 12. Connect the custom domain safely
+## 11. Location and custom-domain status
 
-### Before changing DNS
+The homepage address, catalogue shop link, contact-page address and footer address open a Google Maps search for `Shop 13B, Union Mall, Sharjah` in a new tab. The visible shop address is the one supplied for the business.
 
-1. Log in to your domain registrar / DNS provider.
-2. **Take a screenshot or export of all existing DNS records.**
-3. Pay special attention to:
-   - `MX` records (email routing)
-   - `SPF` (often a TXT record)
-   - `DKIM` (often TXT/CNAME records)
-   - `DMARC` (`_dmarc` TXT record)
-   - Any other TXT records used by your email provider
-4. **Do not delete, replace or overwrite any email-related records.** Only website-related A/AAAA/CNAME records should be changed.
-
-### Apex domain records
-
-For `alkawkabalmassidoors.com` (the apex/root domain), add these records:
-
-| Type | Name / Host | Value |
-|---|---|---|
-| A | `@` | `185.199.108.153` |
-| A | `@` | `185.199.109.153` |
-| A | `@` | `185.199.110.153` |
-| A | `@` | `185.199.111.153` |
-| AAAA | `@` | `2606:50c0:8000::153` |
-| AAAA | `@` | `2606:50c0:8001::153` |
-| AAAA | `@` | `2606:50c0:8002::153` |
-| AAAA | `@` | `2606:50c0:8003::153` |
-
-If your DNS provider supports ALIAS/ANAME, it may allow an ALIAS/ANAME record pointing to `YOUR-USERNAME.github.io` instead of the IP addresses. Use one method, not conflicting records.
-
-Optional: if you also want `www.alkawkabalmassidoors.com` to work, add:
-
-| Type | Name / Host | Value |
-|---|---|---|
-| CNAME | `www` | `YOUR-USERNAME.github.io` |
-
-Do not place a CNAME on the apex `@` if you are using A records there.
-
-### In GitHub
-
-1. Go to **Settings → Pages → Custom domain**.
-2. Type `alkawkabalmassidoors.com`.
-3. Click **Save**.
-4. GitHub may ask you to verify the domain. Follow the verification instructions shown in your repository settings.
-
-### Verify DNS
-
-DNS changes can take from a few minutes to 48 hours. Check with:
-
-```bash
-dig alkawkabalmassidoors.com +noall +answer -t A
-```
-
-The result should show the GitHub Pages IP addresses listed above. Also open the domain in a private/incognito browser window and confirm the website loads.
-
-**Current status:** The existing GitHub Pages site is live at `https://jd577.github.io/alkawkab-al-massi-doors/`. This update package must be committed and pushed to publish these changes. The custom domain is not active; keep `CNAME` omitted unless you intentionally configure it later.
+The site currently uses GitHub Pages only. `alkawkabalmassidoors.com` is not active and this package intentionally omits `CNAME`. Do not change DNS records as part of publishing this update, especially email records such as MX, SPF, DKIM or DMARC. If custom-domain setup is revisited later, coordinate with the person managing the domain and review their DNS screenshot first; never ask for their password.
 
 ---
 
-## 13. Enable HTTPS
+## 12. Product sizes, pricing and catalogue notes
 
-1. Confirm DNS is correct and the custom domain loads over HTTP.
-2. In GitHub, open **Settings → Pages**.
-3. Under **HTTPS**, tick **Enforce HTTPS**.
-4. Wait for GitHub to issue a certificate. A check mark appears next to the custom domain when ready.
-5. Open `https://alkawkabalmassidoors.com` and check that the browser shows a secure lock icon.
+Every product card and details dialog shows `Size: Standard & Custom Sizes`. The catalogue starts with the supplied pricing note:
 
-Extra A/AAAA/ALIAS/ANAME records on the `@` host, or extra CNAME records, can prevent certificate generation. Remove only conflicting **website** records — never email records.
+> Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.
+
+All eight previously supplied prices remain unchanged. The Aluminum Main Gate has no AED amount and is marked `Price on request` rather than using an invented price.
 
 ---
 
-## 14. QA and test results
+## 13. QA and test results
 
 See [`QA_TEST_REPORT.md`](QA_TEST_REPORT.md) for:
 
@@ -369,11 +284,11 @@ See [`QA_TEST_REPORT.md`](QA_TEST_REPORT.md) for:
 
 ---
 
-## 15. Remaining limitations
+## 14. Remaining limitations
 
 - Only one sliding-door photograph was supplied. The same image is currently used for **Sliding Door Single** and **Sliding Door Double**. Replace `assets/images/doors/sliding-single-door.jpg` when a dedicated photo is available.
 - `WPC with sheet.jfif` was intentionally not used, according to the approved photo mapping.
-- The cast-aluminium photo was cropped only to remove the phone status bar and social-media interface; the door itself was not altered.
+- The homepage cast-aluminum photo remains the full supplied door image with its caption below it. The new Aluminum Main Gate card uses the photo you provided.
 - The contact form is a transparent hand-off, not a server-side email service.
-- The current live deployment uses GitHub Pages at `https://jd577.github.io/alkawkab-al-massi-doors/`; edits in this update package must still be pushed to publish them.
+- The previously published version is live at `https://jd577.github.io/alkawkab-al-massi-doors/`; this package must still be pushed to publish the new main-gate and address changes.
 - The custom domain is not active. No warranty, certification, or company history is stated because none was supplied.
