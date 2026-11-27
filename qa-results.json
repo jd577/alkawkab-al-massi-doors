@@ -8,11 +8,43 @@
     "status": "PASS"
   },
   {
+    "id": "CH-FOOTER-ADDRESS-index.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in index.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-EMAIL-index.html",
+    "area": "Contact",
+    "scenario": "Footer email on index.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
     "id": "CH-LOAD-about.html",
     "area": "Loading",
     "scenario": "Load about.html",
     "expected": "HTTP 200",
     "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-ADDRESS-about.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in about.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-EMAIL-about.html",
+    "area": "Contact",
+    "scenario": "Footer email on about.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
     "status": "PASS"
   },
   {
@@ -24,11 +56,43 @@
     "status": "PASS"
   },
   {
+    "id": "CH-FOOTER-ADDRESS-doors.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in doors.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-EMAIL-doors.html",
+    "area": "Contact",
+    "scenario": "Footer email on doors.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
     "id": "CH-LOAD-contact.html",
     "area": "Loading",
     "scenario": "Load contact.html",
     "expected": "HTTP 200",
     "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-ADDRESS-contact.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in contact.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-EMAIL-contact.html",
+    "area": "Contact",
+    "scenario": "Footer email on contact.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
     "status": "PASS"
   },
   {
@@ -45,6 +109,30 @@
     "scenario": "No failed local requests on all four pages",
     "expected": "No failed requests",
     "actual": "No failed requests",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-HERO-FULL",
+    "area": "Images",
+    "scenario": "Homepage uses the complete original photo without cropping",
+    "expected": "588x1050 original crop (UI only) + object-fit contain",
+    "actual": {
+      "w": 588,
+      "h": 1050,
+      "fit": "contain"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "CH-HERO-CAPTION",
+    "area": "Home",
+    "scenario": "Hero caption is readable below the image, without decorative overlap",
+    "expected": "static caption below image",
+    "actual": {
+      "position": "static",
+      "top": 800.984375,
+      "bottom": 788.1875
+    },
     "status": "PASS"
   },
   {
@@ -120,6 +208,22 @@
     "status": "PASS"
   },
   {
+    "id": "CH-DOORS-OFFER",
+    "area": "Products",
+    "scenario": "Catalogue special offer and quote CTA",
+    "expected": "Offer shown; quote leads to contact.html",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-DOORS-SAMPLE-NOTE",
+    "area": "Products",
+    "scenario": "Catalogue clarifies photos are samples and offers WhatsApp/shop details",
+    "expected": "Sample note + correct WhatsApp and address",
+    "actual": "pricing note: only the cast aluminum door is priced per square meter. all other prices are shown as listed. please use request a quote for a custom quotation. photo note: photos shown are samples of specific door designs. for more designs, contact us on whatsapp or visit our shop at shop 13b, union mall, sharjah.",
+    "status": "PASS"
+  },
+  {
     "id": "CH-PROD-1",
     "area": "Products",
     "scenario": "Product 1 name and price",
@@ -192,6 +296,23 @@
     "status": "PASS"
   },
   {
+    "id": "CH-PROD-FULL-FRAME",
+    "area": "Images",
+    "scenario": "All product photos use contain rather than crop",
+    "expected": "8 photos use object-fit: contain",
+    "actual": [
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain"
+    ],
+    "status": "PASS"
+  },
+  {
     "id": "CH-WA-1",
     "area": "WhatsApp",
     "scenario": "Product 1 inquiry message names the product",
@@ -203,8 +324,8 @@
     "id": "CH-QUOTE-1",
     "area": "Products",
     "scenario": "Product 1 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -219,8 +340,8 @@
     "id": "CH-QUOTE-2",
     "area": "Products",
     "scenario": "Product 2 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -235,8 +356,8 @@
     "id": "CH-QUOTE-3",
     "area": "Products",
     "scenario": "Product 3 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -251,8 +372,8 @@
     "id": "CH-QUOTE-4",
     "area": "Products",
     "scenario": "Product 4 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -267,8 +388,8 @@
     "id": "CH-QUOTE-5",
     "area": "Products",
     "scenario": "Product 5 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -283,8 +404,8 @@
     "id": "CH-QUOTE-6",
     "area": "Products",
     "scenario": "Product 6 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -299,8 +420,8 @@
     "id": "CH-QUOTE-7",
     "area": "Products",
     "scenario": "Product 7 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -315,8 +436,16 @@
     "id": "CH-QUOTE-8",
     "area": "Products",
     "scenario": "Product 8 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-CLICK",
+    "area": "Products",
+    "scenario": "Request a Quote click opens Contact Us",
+    "expected": "contact.html",
+    "actual": "http://127.0.0.1:8080/contact.html",
     "status": "PASS"
   },
   {
@@ -336,6 +465,14 @@
     "status": "PASS"
   },
   {
+    "id": "CH-DIALOG-QUOTE",
+    "area": "Products",
+    "scenario": "Dialog Request a Quote opens Contact Us",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
     "id": "CH-WA-CLICK",
     "area": "WhatsApp",
     "scenario": "Clicking product inquiry opens correct WhatsApp URL",
@@ -344,19 +481,75 @@
     "status": "PASS"
   },
   {
+    "id": "CH-HOME-OFFER",
+    "area": "Home",
+    "scenario": "Homepage special offer and quote CTA",
+    "expected": "Free site visit + free door handles; quote opens contact",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-HOME-SAMPLE-NOTE",
+    "area": "Home",
+    "scenario": "Sample-photo note includes WhatsApp and shop address",
+    "expected": "WhatsApp link + Shop 13B address",
+    "actual": "Photo note: Photos shown are samples of specific door designs. For more designs, contact us on WhatsApp or visit our shop at Shop 13B, Union Mall, Sharjah.",
+    "status": "PASS"
+  },
+  {
     "id": "CH-FEATURED",
     "area": "Home",
     "scenario": "Homepage featured products render",
-    "expected": "4 cards with details and quote buttons",
+    "expected": "4 cards with details, quote and WhatsApp buttons",
     "actual": "4",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FEATURED-QUOTE-CLICK",
+    "area": "Home",
+    "scenario": "Homepage Request a Quote opens Contact Us",
+    "expected": "contact.html",
+    "actual": "http://127.0.0.1:8080/contact.html",
     "status": "PASS"
   },
   {
     "id": "CH-EMAIL-LINK",
     "area": "Contact",
-    "scenario": "Email button uses official email",
+    "scenario": "Email button opens Gmail compose in a new tab",
+    "expected": "Gmail compose URL + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-EMAIL-FALLBACK",
+    "area": "Contact",
+    "scenario": "Email app fallback uses official mailto",
     "expected": "mailto:shahryarrafaqat87@gmail.com",
     "actual": "mailto:shahryarrafaqat87@gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-GMAIL-POPUP",
+    "area": "Contact",
+    "scenario": "Clicking Email opens Gmail in a new browser tab",
+    "expected": "New tab with Gmail compose URL",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-SHOP-ADDRESS",
+    "area": "Contact",
+    "scenario": "Shop address is displayed exactly",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Shop 13B, Union Mall, Sharjah",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-SPECIAL-OFFER",
+    "area": "Contact",
+    "scenario": "Special offer is shown and CTA points to the form",
+    "expected": "Free site visit + free door handles; href #inquiry-form",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
     "status": "PASS"
   },
   {
@@ -364,6 +557,14 @@
     "area": "Contact",
     "scenario": "WhatsApp button uses supplied number",
     "expected": "https://wa.me/971582360038",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-GENERAL-POPUP",
+    "area": "WhatsApp",
+    "scenario": "General WhatsApp button opens a new tab with the general message",
+    "expected": "wa.me/971582360038 with the supplied general text",
     "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
     "status": "PASS"
   },
@@ -442,9 +643,25 @@
   {
     "id": "CH-FORM-RESULT",
     "area": "Forms",
-    "scenario": "Prepared inquiry offers WhatsApp and email hand-off",
-    "expected": "Both links correct, no fake success",
-    "actual": "wa=True, mail=True, status=Your inquiry is ready. Open it in WhatsApp or your email app",
+    "scenario": "Prepared inquiry offers WhatsApp, Gmail and mail-app fallback",
+    "expected": "Correct URLs, Gmail opens new tab, no fake success",
+    "actual": "wa=True, gmail=True, target=_blank, mailto=True, status=Your inquiry is ready. Open it in WhatsApp or Gmail and pres",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-GMAIL-PREFILL",
+    "area": "Forms",
+    "scenario": "Gmail handoff includes the official recipient, subject and prepared message",
+    "expected": "to=official email; subject and body prefilled",
+    "actual": "['shahryarrafaqat87@gmail.com'], ['Door inquiry - Folding Door']",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-MAILTO-PREFILL",
+    "area": "Forms",
+    "scenario": "Email-app fallback includes the same prepared inquiry",
+    "expected": "Official recipient, subject and message",
+    "actual": "shahryarrafaqat87@gmail.com, ['Door inquiry - Folding Door']",
     "status": "PASS"
   },
   {
@@ -453,6 +670,22 @@
     "scenario": "WhatsApp inquiry URL is URL-encoded",
     "expected": "Encoded text with % tokens",
     "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-COPY",
+    "area": "Forms",
+    "scenario": "Copy Message button copies the prepared inquiry",
+    "expected": "Clipboard text equals preview",
+    "actual": "Hello, my name is Ahmed Khan.\nI would like to inquire about Folding Door.\n\nPhone: +971 50 123 4567\nEmail: ahmed@example.com\n\nMessage:\nNeed a <folding> door & 100% matching finish \u2014 merci! \u0627\u0631\u062f\u0648",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-CLEAR",
+    "area": "Forms",
+    "scenario": "Clear Form resets fields and hides the prepared result",
+    "expected": "Empty fields; result hidden; counter reset",
+    "actual": "True / hidden=True / counter=0 / 1200",
     "status": "PASS"
   },
   {
@@ -720,11 +953,43 @@
     "status": "PASS"
   },
   {
+    "id": "FF-FOOTER-ADDRESS-index.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in index.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-EMAIL-index.html",
+    "area": "Contact",
+    "scenario": "Footer email on index.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
     "id": "FF-LOAD-about.html",
     "area": "Loading",
     "scenario": "Load about.html",
     "expected": "HTTP 200",
     "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-ADDRESS-about.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in about.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-EMAIL-about.html",
+    "area": "Contact",
+    "scenario": "Footer email on about.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
     "status": "PASS"
   },
   {
@@ -736,11 +1001,43 @@
     "status": "PASS"
   },
   {
+    "id": "FF-FOOTER-ADDRESS-doors.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in doors.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-EMAIL-doors.html",
+    "area": "Contact",
+    "scenario": "Footer email on doors.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
     "id": "FF-LOAD-contact.html",
     "area": "Loading",
     "scenario": "Load contact.html",
     "expected": "HTTP 200",
     "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-ADDRESS-contact.html",
+    "area": "Contact",
+    "scenario": "Shop address shown in contact.html footer",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Aluminum, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-EMAIL-contact.html",
+    "area": "Contact",
+    "scenario": "Footer email on contact.html opens Gmail in a new tab",
+    "expected": "Gmail compose + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
     "status": "PASS"
   },
   {
@@ -757,6 +1054,30 @@
     "scenario": "No failed local requests on all four pages",
     "expected": "No failed requests",
     "actual": "No failed requests",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-HERO-FULL",
+    "area": "Images",
+    "scenario": "Homepage uses the complete original photo without cropping",
+    "expected": "588x1050 original crop (UI only) + object-fit contain",
+    "actual": {
+      "w": 588,
+      "h": 1050,
+      "fit": "contain"
+    },
+    "status": "PASS"
+  },
+  {
+    "id": "FF-HERO-CAPTION",
+    "area": "Home",
+    "scenario": "Hero caption is readable below the image, without decorative overlap",
+    "expected": "static caption below image",
+    "actual": {
+      "position": "static",
+      "top": 801,
+      "bottom": 788.1999969482422
+    },
     "status": "PASS"
   },
   {
@@ -832,6 +1153,22 @@
     "status": "PASS"
   },
   {
+    "id": "FF-DOORS-OFFER",
+    "area": "Products",
+    "scenario": "Catalogue special offer and quote CTA",
+    "expected": "Offer shown; quote leads to contact.html",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-DOORS-SAMPLE-NOTE",
+    "area": "Products",
+    "scenario": "Catalogue clarifies photos are samples and offers WhatsApp/shop details",
+    "expected": "Sample note + correct WhatsApp and address",
+    "actual": "pricing note: only the cast aluminum door is priced per square meter. all other prices are shown as listed. please use request a quote for a custom quotation. photo note: photos shown are samples of specific door designs. for more designs, contact us on whatsapp or visit our shop at shop 13b, union mall, sharjah.",
+    "status": "PASS"
+  },
+  {
     "id": "FF-PROD-1",
     "area": "Products",
     "scenario": "Product 1 name and price",
@@ -904,6 +1241,23 @@
     "status": "PASS"
   },
   {
+    "id": "FF-PROD-FULL-FRAME",
+    "area": "Images",
+    "scenario": "All product photos use contain rather than crop",
+    "expected": "8 photos use object-fit: contain",
+    "actual": [
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain",
+      "contain"
+    ],
+    "status": "PASS"
+  },
+  {
     "id": "FF-WA-1",
     "area": "WhatsApp",
     "scenario": "Product 1 inquiry message names the product",
@@ -915,8 +1269,8 @@
     "id": "FF-QUOTE-1",
     "area": "Products",
     "scenario": "Product 1 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -931,8 +1285,8 @@
     "id": "FF-QUOTE-2",
     "area": "Products",
     "scenario": "Product 2 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -947,8 +1301,8 @@
     "id": "FF-QUOTE-3",
     "area": "Products",
     "scenario": "Product 3 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -963,8 +1317,8 @@
     "id": "FF-QUOTE-4",
     "area": "Products",
     "scenario": "Product 4 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -979,8 +1333,8 @@
     "id": "FF-QUOTE-5",
     "area": "Products",
     "scenario": "Product 5 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -995,8 +1349,8 @@
     "id": "FF-QUOTE-6",
     "area": "Products",
     "scenario": "Product 6 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -1011,8 +1365,8 @@
     "id": "FF-QUOTE-7",
     "area": "Products",
     "scenario": "Product 7 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
     "status": "PASS"
   },
   {
@@ -1027,8 +1381,16 @@
     "id": "FF-QUOTE-8",
     "area": "Products",
     "scenario": "Product 8 Request a Quote link",
-    "expected": "Encoded WhatsApp quote link",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-CLICK",
+    "area": "Products",
+    "scenario": "Request a Quote click opens Contact Us",
+    "expected": "contact.html",
+    "actual": "http://127.0.0.1:8080/contact.html",
     "status": "PASS"
   },
   {
@@ -1048,6 +1410,14 @@
     "status": "PASS"
   },
   {
+    "id": "FF-DIALOG-QUOTE",
+    "area": "Products",
+    "scenario": "Dialog Request a Quote opens Contact Us",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
     "id": "FF-WA-CLICK",
     "area": "WhatsApp",
     "scenario": "Clicking product inquiry opens correct WhatsApp URL",
@@ -1056,19 +1426,75 @@
     "status": "PASS"
   },
   {
+    "id": "FF-HOME-OFFER",
+    "area": "Home",
+    "scenario": "Homepage special offer and quote CTA",
+    "expected": "Free site visit + free door handles; quote opens contact",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-HOME-SAMPLE-NOTE",
+    "area": "Home",
+    "scenario": "Sample-photo note includes WhatsApp and shop address",
+    "expected": "WhatsApp link + Shop 13B address",
+    "actual": "Photo note: Photos shown are samples of specific door designs. For more designs, contact us on WhatsApp or visit our shop at Shop 13B, Union Mall, Sharjah.",
+    "status": "PASS"
+  },
+  {
     "id": "FF-FEATURED",
     "area": "Home",
     "scenario": "Homepage featured products render",
-    "expected": "4 cards with details and quote buttons",
+    "expected": "4 cards with details, quote and WhatsApp buttons",
     "actual": "4",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FEATURED-QUOTE-CLICK",
+    "area": "Home",
+    "scenario": "Homepage Request a Quote opens Contact Us",
+    "expected": "contact.html",
+    "actual": "http://127.0.0.1:8080/contact.html",
     "status": "PASS"
   },
   {
     "id": "FF-EMAIL-LINK",
     "area": "Contact",
-    "scenario": "Email button uses official email",
+    "scenario": "Email button opens Gmail compose in a new tab",
+    "expected": "Gmail compose URL + target=_blank",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-EMAIL-FALLBACK",
+    "area": "Contact",
+    "scenario": "Email app fallback uses official mailto",
     "expected": "mailto:shahryarrafaqat87@gmail.com",
     "actual": "mailto:shahryarrafaqat87@gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-GMAIL-POPUP",
+    "area": "Contact",
+    "scenario": "Clicking Email opens Gmail in a new browser tab",
+    "expected": "New tab with Gmail compose URL",
+    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-SHOP-ADDRESS",
+    "area": "Contact",
+    "scenario": "Shop address is displayed exactly",
+    "expected": "Shop 13B, Union Mall, Sharjah",
+    "actual": "Shop 13B, Union Mall, Sharjah",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-SPECIAL-OFFER",
+    "area": "Contact",
+    "scenario": "Special offer is shown and CTA points to the form",
+    "expected": "Free site visit + free door handles; href #inquiry-form",
+    "actual": "SPECIAL OFFER Free site visit for measurements and free door handles. REQUEST A QUOTE",
     "status": "PASS"
   },
   {
@@ -1076,6 +1502,14 @@
     "area": "Contact",
     "scenario": "WhatsApp button uses supplied number",
     "expected": "https://wa.me/971582360038",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-GENERAL-POPUP",
+    "area": "WhatsApp",
+    "scenario": "General WhatsApp button opens a new tab with the general message",
+    "expected": "wa.me/971582360038 with the supplied general text",
     "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
     "status": "PASS"
   },
@@ -1154,9 +1588,25 @@
   {
     "id": "FF-FORM-RESULT",
     "area": "Forms",
-    "scenario": "Prepared inquiry offers WhatsApp and email hand-off",
-    "expected": "Both links correct, no fake success",
-    "actual": "wa=True, mail=True, status=Your inquiry is ready. Open it in WhatsApp or your email app",
+    "scenario": "Prepared inquiry offers WhatsApp, Gmail and mail-app fallback",
+    "expected": "Correct URLs, Gmail opens new tab, no fake success",
+    "actual": "wa=True, gmail=True, target=_blank, mailto=True, status=Your inquiry is ready. Open it in WhatsApp or Gmail and pres",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-GMAIL-PREFILL",
+    "area": "Forms",
+    "scenario": "Gmail handoff includes the official recipient, subject and prepared message",
+    "expected": "to=official email; subject and body prefilled",
+    "actual": "['shahryarrafaqat87@gmail.com'], ['Door inquiry - Folding Door']",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-MAILTO-PREFILL",
+    "area": "Forms",
+    "scenario": "Email-app fallback includes the same prepared inquiry",
+    "expected": "Official recipient, subject and message",
+    "actual": "shahryarrafaqat87@gmail.com, ['Door inquiry - Folding Door']",
     "status": "PASS"
   },
   {
@@ -1165,6 +1615,22 @@
     "scenario": "WhatsApp inquiry URL is URL-encoded",
     "expected": "Encoded text with % tokens",
     "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-COPY",
+    "area": "Forms",
+    "scenario": "Copy Message button copies the prepared inquiry",
+    "expected": "Clipboard text equals preview",
+    "actual": "Hello, my name is Ahmed Khan.\nI would like to inquire about Folding Door.\n\nPhone: +971 50 123 4567\nEmail: ahmed@example.com\n\nMessage:\nNeed a <folding> door & 100% matching finish \u2014 merci! \u0627\u0631\u062f\u0648",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-CLEAR",
+    "area": "Forms",
+    "scenario": "Clear Form resets fields and hides the prepared result",
+    "expected": "Empty fields; result hidden; counter reset",
+    "actual": "True / hidden=True / counter=0 / 1200",
     "status": "PASS"
   },
   {

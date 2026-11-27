@@ -16,6 +16,7 @@
   }
 
   var BUSINESS_EMAIL = 'shahryarrafaqat87@gmail.com';
+  var GMAIL_COMPOSE_URL = 'https://mail.google.com/mail/?view=cm&fs=1';
   var EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var MAX_MESSAGE_LENGTH = 1200;
 
@@ -41,6 +42,7 @@
   var resultStatus = document.getElementById('result-status');
   var whatsappButton = document.getElementById('send-whatsapp');
   var emailButton = document.getElementById('send-email');
+  var emailFallbackButton = document.getElementById('send-email-fallback');
   var copyButton = document.getElementById('copy-message');
   var clearButton = document.getElementById('clear-form');
   var counter = document.getElementById('message-counter');
@@ -141,14 +143,23 @@
   function showPreparedInquiry(values, inquiryText) {
     resultPanel.hidden = false;
     resultPreview.textContent = inquiryText;
-    resultStatus.textContent = 'Your inquiry is ready. Open it in WhatsApp or your email app and press Send there. No message has been sent from this page yet.';
+    resultStatus.textContent = 'Your inquiry is ready. Open it in WhatsApp or Gmail and press Send there. You can also use your device email app. No message has been sent from this page yet.';
 
     whatsappButton.href = catalogue.buildWhatsAppUrl(inquiryText);
 
     var subject = 'Door inquiry - ' + values.category;
-    emailButton.href = 'mailto:' + BUSINESS_EMAIL +
-      '?subject=' + encodeURIComponent(subject) +
+    var query = '?view=cm&fs=1&to=' + encodeURIComponent(BUSINESS_EMAIL) +
+      '&su=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(inquiryText);
+    emailButton.href = 'https://mail.google.com/mail/' + query;
+    emailButton.target = '_blank';
+    emailButton.rel = 'noopener noreferrer';
+
+    if (emailFallbackButton) {
+      emailFallbackButton.href = 'mailto:' + BUSINESS_EMAIL +
+        '?subject=' + encodeURIComponent(subject) +
+        '&body=' + encodeURIComponent(inquiryText);
+    }
 
     resultPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }

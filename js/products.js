@@ -20,8 +20,7 @@
       alt: 'Bronze cast aluminum double entry doors with slim vertical handles and a black frame',
       category: 'Aluminum',
       featured: true,
-      inquiryMessage: 'Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Cast Aluminum Door. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.'
     },
     {
       id: 'wpc-simple-door',
@@ -33,8 +32,7 @@
       alt: 'Grey WPC door with a slim geometric silver inlay and a lever handle',
       category: 'WPC',
       featured: true,
-      inquiryMessage: 'Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the WPC Doors (Simple). Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.'
     },
     {
       id: 'wpc-long-sheet-door',
@@ -46,8 +44,7 @@
       alt: 'Taupe WPC door with a long-sheet finish and a higher panel above the door leaf',
       category: 'WPC',
       featured: false,
-      inquiryMessage: 'Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the WPC Doors (Long Sheet Both Sides). Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.'
     },
     {
       id: 'simple-aluminum-door',
@@ -59,8 +56,7 @@
       alt: 'Dark charcoal aluminum door with frosted glass panels and a silver lever handle',
       category: 'Aluminum',
       featured: false,
-      inquiryMessage: 'Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Simple Aluminum Door. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.'
     },
     {
       id: 'folding-door',
@@ -72,8 +68,7 @@
       alt: 'Warm wooden folding door with narrow vertical slats and small top pulls',
       category: 'Folding',
       featured: false,
-      inquiryMessage: 'Hello, I am interested in your Folding Door. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Folding Door. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Folding Door. Please share more details and quotation information.'
     },
     {
       id: 'hidden-door',
@@ -85,8 +80,7 @@
       alt: 'Woodgrain wall with a concealed door opened beside a marked invisible-door plaque',
       category: 'Hidden',
       featured: true,
-      inquiryMessage: 'Hello, I am interested in your Hidden Door. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Hidden Door. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Hidden Door. Please share more details and quotation information.'
     },
     {
       id: 'sliding-single-door',
@@ -98,8 +92,7 @@
       alt: 'Grey sliding door panel with a slim recessed black pull, shown as a representative sliding-door image',
       category: 'Sliding',
       featured: false,
-      inquiryMessage: 'Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Sliding Door Single. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.'
     },
     {
       id: 'sliding-double-door',
@@ -111,8 +104,7 @@
       alt: 'Two dark grey sliding door panels parted in the centre of a wide opening',
       category: 'Sliding',
       featured: true,
-      inquiryMessage: 'Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.',
-      quoteMessage: 'Hello, I would like to request a quote for the Sliding Door Double. Please let me know which dimensions and details you need.'
+      inquiryMessage: 'Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.'
     }
   ];
 

@@ -1,17 +1,19 @@
 # Al Kawkab Al Massi Doors — Website
 
-A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. It is currently deployed at `https://jd577.github.io/alkawkab-al-massi-doors/` and can also be prepared for the custom domain `alkawkabalmassidoors.com`.
+A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. It is currently deployed at `https://jd577.github.io/alkawkab-al-massi-doors/` and can also be prepared for the custom domain `alkawkabalmassidoors.com`. This update adds the supplied shop address and offer, full uncropped product-photo display, Contact Us quote routing, Gmail compose links, and separate WhatsApp inquiry actions.
 
 **Official contact details used throughout the site**
 
 - Email: `shahryarrafaqat87@gmail.com`
 - WhatsApp: `+971 58 236 0038`
 - WhatsApp link: `https://wa.me/971582360038`
+- Shop address: `Shop 13B, Union Mall, Sharjah`
+- Special offer: free site visit for measurements and free door handles
 - Currency: AED
 - Language: English
 - Target market: United Arab Emirates
 
-No other email address, phone number or business location is used.
+No other email address or phone number is used. The shop address above is the only business location shown.
 
 ---
 
@@ -171,10 +173,11 @@ Do not add installation fees, discounts or calculated totals unless you have app
 The official email is `shahryarrafaqat87@gmail.com`. It appears in:
 
 - `index.html`, `about.html`, `doors.html`, `contact.html` — footer and contact sections
-- `contact.html` — email buttons
-- `js/contact.js` — the `BUSINESS_EMAIL` constant used by the prepared email option
+- All four HTML footers — Gmail compose links that open in a new tab
+- `contact.html` — Gmail compose link plus an explicit `mailto:` fallback
+- `js/contact.js` — the `BUSINESS_EMAIL` constant used by prepared Gmail and mail-app links
 
-If the email ever changes, update **all** of these places. Every email link must start with `mailto:`.
+If the email ever changes, update **all** of these places. The visible email opens a Gmail compose tab. Keep a `mailto:` fallback on the Contact page and form result for people using another email app.
 
 ### WhatsApp number
 
@@ -194,12 +197,13 @@ These appear in page titles, meta tags, the logo alt text, structured data, `rob
 
 ## 8. Update WhatsApp messages
 
-All product-specific messages live in `js/products.js`:
+Product-specific WhatsApp inquiry messages live in `js/products.js`:
 
 ```js
-inquiryMessage: 'Hello, I am interested in your ...',
-quoteMessage: 'Hello, I would like to request a quote for the ...'
+inquiryMessage: 'Hello, I am interested in your ...'
 ```
+
+The separate **Request a Quote** buttons open `contact.html`; product-specific WhatsApp inquiry links remain available beside them.
 
 The URL builder is also in that file:
 
@@ -222,7 +226,8 @@ The general WhatsApp message used by header/footer buttons is in `js/main.js` un
 3. On success, the form **prepares** an inquiry and displays it for review.
 4. The visitor chooses one of:
    - **Send via WhatsApp** — opens the prefilled message in WhatsApp / WhatsApp Web.
-   - **Send via Email** — opens their email app with the official address.
+   - **Open Gmail to Send** — opens a prefilled Gmail compose page in a new browser tab.
+   - **Use email app instead** — opens a `mailto:` link for the device's configured email app.
    - **Copy Message** — copies the text for manual sending.
 
 Nothing is stored in a database or sent automatically. The page never shows a false “message received” confirmation.
@@ -264,6 +269,19 @@ You can also upload the files through the GitHub web interface: **Add file → U
 5. Wait a few minutes, then confirm GitHub shows a published site URL.
 
 For the current GitHub-only deployment, the `CNAME` file is intentionally omitted. To use a custom domain later, recreate `CNAME` in the repository root (or add it in GitHub Pages settings).
+
+### Publish a later update to the existing repository
+
+1. Copy the updated website files over the existing repository folder. Keep the hidden `.git` folder; do not delete it.
+2. In a terminal opened in the repository folder, run:
+
+```powershell
+git add .
+git commit -m "Update website"
+git push
+```
+
+3. Wait for GitHub Pages to finish publishing, then refresh the live website.
 
 ---
 
@@ -323,7 +341,7 @@ dig alkawkabalmassidoors.com +noall +answer -t A
 
 The result should show the GitHub Pages IP addresses listed above. Also open the domain in a private/incognito browser window and confirm the website loads.
 
-**Important:** This project is prepared for deployment but has not been deployed by the developer. Do not consider the site live until GitHub Pages and domain verification are complete.
+**Current status:** The existing GitHub Pages site is live at `https://jd577.github.io/alkawkab-al-massi-doors/`. This update package must be committed and pushed to publish these changes. The custom domain is not active; keep `CNAME` omitted unless you intentionally configure it later.
 
 ---
 
@@ -357,5 +375,5 @@ See [`QA_TEST_REPORT.md`](QA_TEST_REPORT.md) for:
 - `WPC with sheet.jfif` was intentionally not used, according to the approved photo mapping.
 - The cast-aluminium photo was cropped only to remove the phone status bar and social-media interface; the door itself was not altered.
 - The contact form is a transparent hand-off, not a server-side email service.
-- The site has not been deployed or DNS-verified by the developer.
-- No physical business address, showroom location, warranty, certification or company history is stated because none was supplied.
+- The current live deployment uses GitHub Pages at `https://jd577.github.io/alkawkab-al-massi-doors/`; edits in this update package must still be pushed to publish them.
+- The custom domain is not active. No warranty, certification, or company history is stated because none was supplied.

@@ -114,8 +114,11 @@
   }
 
   .hero__image {
-    aspect-ratio: 4 / 3;
-    object-position: center 18%;
+    height: clamp(420px, 68vh, 620px);
+    min-height: 420px;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
   }
 
   .about-grid,
@@ -338,11 +341,24 @@
   }
 
   .hero__image {
-    aspect-ratio: 4 / 4.4;
-    object-position: center 12%;
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
   }
 
   .hero h1 {
     font-size: clamp(2.5rem, 4.4vw, 3.8rem);
+  }
+}
+
+
+@media (max-width: 600px) {
+  .special-offer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .special-offer .btn {
+    width: 100%;
   }
 }

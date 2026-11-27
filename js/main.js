@@ -152,9 +152,9 @@
     actions.appendChild(makeButton('View Details', 'btn btn--small btn--dark', { action: 'details', productId: product.id }));
     actions.appendChild(makeLink(
       'Request a Quote',
-      buildWhatsAppUrl(product.quoteMessage),
+      'contact.html',
       'btn btn--small btn--gold',
-      { target: '_blank', rel: 'noopener noreferrer', 'aria-label': 'Request a quote for ' + product.name + ' on WhatsApp' }
+      { 'aria-label': 'Request a quote for ' + product.name + ' through the contact form' }
     ));
 
     if (withWhatsAppButton) {
@@ -184,7 +184,7 @@
       products.filter(function (product) {
         return product.featured;
       }).forEach(function (product) {
-        featuredGrid.appendChild(createProductCard(product, false));
+        featuredGrid.appendChild(createProductCard(product, true));
       });
     }
   }
@@ -216,9 +216,11 @@
       price.textContent = product.price + (product.priceNote ? ' ' + product.priceNote : '');
       description.textContent = product.description;
       inquiry.href = buildWhatsAppUrl(product.inquiryMessage);
-      quote.href = buildWhatsAppUrl(product.quoteMessage);
+      quote.href = 'contact.html';
+      quote.removeAttribute('target');
+      quote.removeAttribute('rel');
       inquiry.setAttribute('aria-label', 'Send a WhatsApp inquiry about ' + product.name);
-      quote.setAttribute('aria-label', 'Request a quote for ' + product.name + ' on WhatsApp');
+      quote.setAttribute('aria-label', 'Request a quote for ' + product.name + ' through the contact form');
 
       if (typeof dialog.showModal === 'function') {
         dialog.showModal();
