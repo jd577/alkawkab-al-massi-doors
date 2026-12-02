@@ -1,19 +1,19 @@
 # Al Kawkab Al Massi Doors — Website
 
-A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. The previously published version is live at `https://jd577.github.io/alkawkab-al-massi-doors/`. This ZIP contains the next requested update; it is not published until you copy it into the existing repository and push it. The custom domain is inactive, so the package has no `CNAME` file.
+A responsive, static business website built with HTML5, CSS3 and vanilla JavaScript. The public site is hosted on GitHub Pages at `https://alkawkabalmassidoors.com/`. This local SEO package is not live until it is merged and GitHub Pages finishes deploying it. Keep the active `CNAME` file in the repository; GitHub Pages remains the hosting backend.
 
-**Official contact details used throughout the site**
+**Business details displayed on the site**
 
 - Email: `shahryarrafaqat87@gmail.com`
 - WhatsApp: `+971 58 236 0038`
 - WhatsApp link: `https://wa.me/971582360038`
-- Shop address: `Shop 13B, Union Mall, Sharjah`
-- Special offer: Free site visit for measurements + free door handles
+- Shop address displayed: `Shop 13B, Union Mall, Sharjah`
 - Currency: AED
 - Language: English
 - Target market: United Arab Emirates
+- Existing promotional copy: “Free site visit for measurements + free door handles.” Confirm that this offer is still valid before republishing.
 
-No other email address or phone number is used. The shop address above is the only business location shown.
+No other email address or phone number is used. The site does not claim a verified Google Maps pin; its map links open a search for the displayed shop address.
 
 ---
 
@@ -31,23 +31,25 @@ alkawkab-al-massi-doors/
 │   └── responsive.css          Breakpoints and mobile navigation
 │
 ├── js/
-│   ├── products.js             SINGLE SOURCE for products, prices and WhatsApp text
-│   ├── main.js                 Navigation, product cards, detail dialog, general links
-│   └── contact.js             Form validation and WhatsApp/email hand-off
+│   ├── products.js             Source of product names, prices, sizes, photos and inquiry text
+│   ├── main.js                 Navigation, detail dialog and progressive enhancements
+│   └── contact.js              Form validation and WhatsApp/email hand-off
 │
+├── scripts/
+│   ├── generate_static_catalogue.py  Sync crawlable HTML cards from products.js
+│   └── generate_webp.py              Rebuild WebP photo copies from original JPEGs
 ├── assets/
-│   ├── logo/
-│   │   ├── al-kawkab-al-massi-logo.jpg   Full official logo (header/footer)
-│   │   └── logo-emblem.jpg               Cropped emblem (favicon source)
-│   ├── icons/
-│   │   └── apple-touch-icon.png
-│   └── images/doors/           Original door photographs, including your new main-gate photo
+│   ├── logo/                   Original business logo and emblem
+│   ├── icons/                  Apple touch icon
+│   └── images/                 Original user-provided JPEG photos plus WebP copies
 │
 ├── favicon.ico                 Generated from the original logo emblem
-├── robots.txt
-├── sitemap.xml
-├── QA_TEST_REPORT.md           Full QA results, bugs and limitations
-├── qa-results.json             Machine-readable automated test log
+├── robots.txt                  Allows crawling and points to the custom-domain sitemap
+├── sitemap.xml                 Four canonical site URLs
+├── CNAME                       Active custom domain for GitHub Pages
+├── QA_TEST_REPORT.md           Local QA results, audit limits and deployment notes
+├── SEO_AUDIT_REPORT.md         Pre-deployment findings and owner checklist
+├── qa-results.json             Machine-readable local validation results
 └── README.md                   This file
 ```
 
@@ -110,39 +112,30 @@ Recommended filenames are already in use:
 | `assets/images/doors/sliding-single-door.jpg` | Sliding Door Single |
 | `assets/images/doors/sliding-double-door.jpg` | Sliding Door Double |
 
-**To replace a photo:** keep the same filename and overwrite the file, or change the `image` path in `js/products.js` if you use a different filename.
+**To replace a photo:** keep the same JPEG filename and overwrite the original. Then run `python3 scripts/generate_webp.py` to refresh the WebP copy and responsive variants, followed by `python3 scripts/generate_static_catalogue.py` to refresh the static product cards. `generate_webp.py` needs Pillow (`python3 -m pip install Pillow`). If you use a new filename, update the `image` path and image dimensions in `js/products.js` first.
 
 Image tips:
 
-- Use JPEG for photographs.
+- Use JPEG for original photographs; generated WebP files are smaller browser versions.
 - Aim for roughly 900–1600 px on the longest side.
-- Keep file sizes under about 250 KB per photo where possible.
+- Keep the original file sizes under about 250 KB per photo where possible.
 - Do not add stock photos or AI-generated doors.
 - If a new photo needs different cropping, update `object-position` in `css/style.css` for `.product-card__media img`.
+- Keep both the original JPEG and its matching `.webp` file in the package.
 
 ---
 
-## 5. Update product names
+## 5. Update product names and details
 
-Open `js/products.js`. Each product has a `name` field:
+Edit the product record in `js/products.js`. This remains the source for names, prices, size text, descriptions, images and WhatsApp inquiry messages. After changes, run:
 
-```js
-{
-  id: 'cast-aluminum-door',
-  name: 'Cast Aluminum Door',
-  ...
-}
+```bash
+python3 scripts/generate_static_catalogue.py
 ```
 
-Change the text inside the quotes. The name automatically updates on:
+This regenerates the crawlable product cards in `index.html` and `doors.html` from the same product data. Visitors and crawlers can read those names, prices, descriptions, photos and enquiry links even when JavaScript is unavailable. JavaScript adds the interactive details dialog and other enhancements. The Contact-page category dropdown also reads from `js/products.js`.
 
-- The homepage featured cards
-- The full catalogue
-- The product detail dialog
-- The WhatsApp messages
-- The contact form dropdown
-
-If you rename a WhatsApp message manually, see section 9.
+If you rename a WhatsApp message manually, use the URL builder in `js/products.js`; it encodes special characters for the link.
 
 ---
 
@@ -192,7 +185,7 @@ Use the international format **without** `+`, spaces or brackets in `https://wa.
 
 ### Business name / domain
 
-These appear in page titles, meta tags, the logo alt text, structured data, `robots.txt`, `sitemap.xml` and `QA_TEST_REPORT.md`. Canonical links currently use the GitHub Pages URL; no `CNAME` is included.
+The live website uses `https://alkawkabalmassidoors.com/`. Each page canonical/Open Graph URL, `robots.txt` sitemap location, and `sitemap.xml` use this custom domain. `CNAME` contains `alkawkabalmassidoors.com` and must remain in the repository.
 
 ---
 
@@ -235,30 +228,30 @@ Nothing is stored in a database or sent automatically. The page never shows a fa
 
 ---
 
-## 10. Publish these changes to the existing GitHub repository
+## 10. Publish this package to the existing GitHub repository
 
-The active repository is `https://github.com/jd577/alkawkab-al-massi-doors` on branch `main`. The existing Pages site is `https://jd577.github.io/alkawkab-al-massi-doors/`.
+The active repository is `https://github.com/jd577/alkawkab-al-massi-doors` on branch `main`. The live website is `https://alkawkabalmassidoors.com/`.
 
-1. Extract the ZIP into the folder above your existing `alkawkab-al-massi-doors` repository folder, then replace the website files. Keep the hidden `.git` folder and do not add a `CNAME` file.
+1. Copy the package files into the existing repository folder. Keep its hidden `.git` folder and retain the included `CNAME` file.
 2. Open PowerShell in the repository folder and run:
 
 ```powershell
-git add .
-git commit -m "Update door catalogue and location"
+git add -A
+git commit -m "Improve technical SEO and crawlable catalogue"
 git push
 ```
 
-3. Wait for the GitHub Pages deployment to finish, then refresh the website. The update in this ZIP remains unpublished until the push succeeds.
+3. Wait for the GitHub Pages deployment to finish. Then check the live pages, `https://alkawkabalmassidoors.com/robots.txt`, and `https://alkawkabalmassidoors.com/sitemap.xml`. These local SEO changes are not live until the push and deployment succeed.
 
-GitHub Pages is already configured for this repository; do not create a new repository or change Pages settings for this update.
+GitHub Pages is already configured for this repository; do not create a new repository or change Pages settings for this update. Search Console verification and sitemap submission are separate owner tasks, not part of this package.
 
 ---
 
 ## 11. Location and custom-domain status
 
-The homepage address, catalogue shop link, contact-page address and footer address open a Google Maps search for `Shop 13B, Union Mall, Sharjah` in a new tab. The visible shop address is the one supplied for the business.
+The homepage, catalogue, Contact page and footer link to a Google Maps search for the displayed text `Shop 13B, Union Mall, Sharjah` in a new tab. This is a search link, not a confirmed map pin. The exact unit number has not been independently verified, so confirm it before treating it as a precise location.
 
-The site currently uses GitHub Pages only. `alkawkabalmassidoors.com` is not active and this package intentionally omits `CNAME`. Do not change DNS records as part of publishing this update, especially email records such as MX, SPF, DKIM or DMARC. If custom-domain setup is revisited later, coordinate with the person managing the domain and review their DNS screenshot first; never ask for their password.
+The custom domain `https://alkawkabalmassidoors.com/` is active and points to GitHub Pages. This package retains the current `CNAME` file. No DNS change is part of this update; do not modify DNS records, especially email records such as MX, SPF, DKIM or DMARC.
 
 ---
 
@@ -274,21 +267,17 @@ All eight previously supplied prices remain unchanged. The Aluminum Main Gate ha
 
 ## 13. QA and test results
 
-See [`QA_TEST_REPORT.md`](QA_TEST_REPORT.md) for:
-
-- Functional, form, negative, responsive, browser, SEO and deployment tests
-- Actual pass/fail results
-- Bugs found and fixed
-- Lighthouse scores
-- Remaining limitations
+See [`QA_TEST_REPORT.md`](QA_TEST_REPORT.md) for the local test run, Lighthouse scores and limitations. See [`SEO_AUDIT_REPORT.md`](SEO_AUDIT_REPORT.md) for the public-site baseline, exact robots/sitemap content, SEO changes and deployment checklist.
 
 ---
 
-## 14. Remaining limitations
+## 14. Remaining limitations and owner checks
 
-- Only one sliding-door photograph was supplied. The same image is currently used for **Sliding Door Single** and **Sliding Door Double**. Replace `assets/images/doors/sliding-single-door.jpg` when a dedicated photo is available.
-- `WPC with sheet.jfif` was intentionally not used, according to the approved photo mapping.
-- The homepage cast-aluminum photo remains the full supplied door image with its caption below it. The new Aluminum Main Gate card uses the photo you provided.
+- The sliding-single and sliding-double JPEGs are currently identical; the single-door entry labels its photo as a representative sample. Replace it with a dedicated original photo when available, then regenerate WebP and static catalogue files.
+- The homepage keeps the complete supplied cast-aluminum photo, with its caption below and outside the image. The Aluminum Main Gate card uses the supplied gate photo.
 - The contact form is a transparent hand-off, not a server-side email service.
-- The previously published version is live at `https://jd577.github.io/alkawkab-al-massi-doors/`; this package must still be pushed to publish the new main-gate and address changes.
-- The custom domain is not active. No warranty, certification, or company history is stated because none was supplied.
+- Confirm that the existing “Free site visit for measurements + free door handles” offer is still active before republishing.
+- Confirm the displayed `Shop 13B` unit before treating the Google Maps search as a verified precise location.
+- The custom-domain website is live, but this package's updated SEO files are local until pushed and deployed.
+- Google Search Console verification and sitemap submission are owner tasks; no indexing or ranking outcome is guaranteed.
+- No warranty, certification, review, award, or company-history claims are added.

@@ -267,6 +267,11 @@ button {
   line-height: 0;
 }
 
+.brand__picture,
+.footer__logo-picture {
+  display: block;
+}
+
 .brand img {
   width: 112px;
   height: 112px;
@@ -458,6 +463,11 @@ button {
   content: none;
 }
 
+.hero__picture {
+  display: block;
+  width: 100%;
+}
+
 .hero__image {
   position: relative;
   display: block;
@@ -569,6 +579,12 @@ button {
   overflow: hidden;
   aspect-ratio: 4 / 5;
   background: var(--sand);
+}
+
+.product-card__picture {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 
 .product-card__media img {
@@ -723,6 +739,28 @@ button {
   font-size: 0.95rem;
   font-style: normal;
   line-height: 1.6;
+}
+
+/* ---------- catalogue category guide ---------- */
+
+.category-guide {
+  margin-top: 3rem;
+}
+
+.category-guide__grid .approach-item p + p {
+  margin-top: 0.9rem;
+}
+
+.category-guide__link {
+  color: var(--navy);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 164, 92, 0.8);
+  text-underline-offset: 3px;
+}
+
+.category-guide__link:hover {
+  color: var(--gold-dark);
 }
 
 /* ---------- why choose us ---------- */
@@ -1105,6 +1143,13 @@ button {
 .dialog__layout {
   display: grid;
   grid-template-columns: 0.82fr 1.18fr;
+}
+
+.dialog__picture {
+  display: block;
+  min-width: 0;
+  min-height: 420px;
+  background: var(--sand);
 }
 
 .dialog__image {

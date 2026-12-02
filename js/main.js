@@ -12,6 +12,21 @@
 
   var products = catalogue.products;
   var buildWhatsAppUrl = catalogue.buildWhatsAppUrl;
+  var CARD_IMAGE_SIZES = '(max-width: 600px) calc(100vw - 2rem), (max-width: 1000px) calc(50vw - 2rem), (max-width: 1100px) calc(33vw - 2rem), 390px';
+
+  function getProductWebpSrcset(product) {
+    var stem = product.image.replace(/\.(?:jpe?g)$/i, '');
+    var width = Number(product.imageWidth || 800);
+    var candidates = [];
+    if (width > 480) {
+      candidates.push(stem + '-480w.webp 480w');
+    }
+    if (width > 800) {
+      candidates.push(stem + '-800w.webp 800w');
+    }
+    candidates.push(stem + '.webp ' + width + 'w');
+    return candidates.join(', ');
+  }
 
   /* ------------------------------------------------------------------ */
   /* Mobile navigation                                                   */
@@ -114,6 +129,14 @@
     var media = document.createElement('div');
     media.className = 'product-card__media';
 
+    var picture = document.createElement('picture');
+    picture.className = 'product-card__picture';
+    var source = document.createElement('source');
+    source.srcset = getProductWebpSrcset(product);
+    source.sizes = CARD_IMAGE_SIZES;
+    source.type = 'image/webp';
+    picture.appendChild(source);
+
     var image = document.createElement('img');
     image.src = product.image;
     image.alt = product.alt;
@@ -121,7 +144,8 @@
     image.decoding = 'async';
     image.width = product.imageWidth || 800;
     image.height = product.imageHeight || 1000;
-    media.appendChild(image);
+    picture.appendChild(image);
+    media.appendChild(picture);
 
     var tag = document.createElement('span');
     tag.className = 'product-card__tag';
@@ -178,14 +202,14 @@
 
   function renderProductGrids() {
     var allGrid = document.getElementById('all-products-grid');
-    if (allGrid) {
+    if (allGrid && !allGrid.querySelector('.product-card')) {
       products.forEach(function (product) {
         allGrid.appendChild(createProductCard(product, true));
       });
     }
 
     var featuredGrid = document.getElementById('featured-products-grid');
-    if (featuredGrid) {
+    if (featuredGrid && !featuredGrid.querySelector('.product-card')) {
       products.filter(function (product) {
         return product.featured;
       }).forEach(function (product) {
@@ -204,6 +228,7 @@
     }
 
     var image = document.getElementById('dialog-image');
+    var imageWebp = document.getElementById('dialog-image-webp');
     var title = document.getElementById('dialog-title');
     var price = document.getElementById('dialog-price');
     var size = document.getElementById('dialog-size');
@@ -216,8 +241,14 @@
       if (!product) {
         return;
       }
+      if (imageWebp) {
+        imageWebp.srcset = getProductWebpSrcset(product);
+        imageWebp.sizes = '(max-width: 768px) 90vw, 40vw';
+      }
       image.src = product.image;
       image.alt = product.alt;
+      image.width = product.imageWidth || 800;
+      image.height = product.imageHeight || 1000;
       title.textContent = product.name;
       price.textContent = product.price + (product.priceNote ? ' ' + product.priceNote : '');
       if (size) {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jd577.github.io/alkawkab-al-massi-doors/sitemap.xml
+Sitemap: https://alkawkabalmassidoors.com/sitemap.xml

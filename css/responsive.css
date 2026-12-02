@@ -150,7 +150,12 @@
     grid-template-columns: 1fr;
   }
 
+  .dialog__picture {
+    min-height: 0;
+  }
+
   .dialog__image {
+    height: auto;
     min-height: 0;
     max-height: 320px;
     object-position: center 18%;

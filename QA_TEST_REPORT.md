@@ -1,52 +1,71 @@
-# QA Test Report — Al Kawkab Al Massi Doors
+# QA Test Report — Technical SEO package
 
-**Report date:** 2026-11-26  
-**Package:** Final requested local update, not yet published  
-**Test target:** `http://127.0.0.1:8080`  
-**Browsers:** Playwright Chromium and Firefox  
-**Machine-readable results:** `qa-results.json`
+**Report date:** 26 November 2026  
+**Package:** Full custom-domain technical SEO update  
+**Test target:** Local copy served at `http://127.0.0.1:8080`  
+**Browsers:** Playwright Chromium and Firefox; JavaScript-disabled Chromium check  
+**Machine-readable results:** `qa-results.json`  
+**Public deployment:** Not performed
 
 ## Summary
 
-> **284 automated checks passed; 0 failed** across Chromium and Firefox. The tests ran against the updated local package. The ZIP has not been pushed; the previously published GitHub Pages version remains live until the repository is updated.
+> **167 automated checks passed; 0 failed.** The checks cover the local package only. The custom-domain public site is still serving the previous deployment until the package is pushed and GitHub Pages deploys it.
 
-## Main checks
+## Key results
 
 | Area | Result | What was checked |
 |---|---:|---|
-| Page loading | PASS | Home, About, Doors and Contact return HTTP 200 in both browsers. |
-| Catalogue | PASS | Nine door types display, including Aluminum Main Gate with the customer-supplied image. The eight earlier prices are unchanged; the new gate is labelled “Price on request” because no AED amount was supplied. |
-| Size details | PASS | Every product card and the product-details dialog show “Size: Standard & Custom Sizes”. |
-| Pricing note | PASS | The requested pricing note is above the product listings; the previous per-square-meter-only note was removed. Existing product prices remain present. |
-| Sample note | PASS | Updated note appears on Home and Doors, with a correctly addressed WhatsApp link and a shop-location link. |
-| Home address | PASS | “Shop 13B, Union Mall, Sharjah” appears below the business name, links to a Google Maps search in a new tab, and is followed by the requested UAE supply-and-installation line. |
-| Product actions | PASS | All product quote actions lead to Contact Us; product WhatsApp links use `https://wa.me/971582360038` with product-specific encoded messages. |
-| Special offer | PASS | “Free site visit for measurements + free door handles.” appears on Home, Doors and Contact. |
-| Contact and email | PASS | Shop address is linked to Maps; Gmail compose opens in a new tab with the official email; the `mailto:` fallback remains available. |
-| Contact form | PASS | Required fields and email validation, all nine categories, long text, special characters, WhatsApp/Gmail hand-offs, copy and clear controls were tested. The form does not claim to send automatically. |
-| Product details | PASS | Details dialog opens and closes; the new gate image, quote status, size, quote action and WhatsApp action were checked. |
-| Responsive layout | PASS | No horizontal overflow on all four pages at 320, 375, 425, 768, 1024, 1366 and 1920 px in both browsers. Mobile navigation also passed. |
-| Runtime/resources | PASS | No JavaScript console errors or unexpected failed requests on the tested pages. Local images loaded with meaningful alt text. |
-| Deployment files | PASS | `robots.txt`, sitemap and favicon served; no `CNAME` is included for the GitHub-only deployment. |
+| Page metadata | PASS | Four unique titles and descriptions, canonical URLs, Open Graph/Twitter tags and `index, follow` directives. |
+| Robots and sitemap | PASS | Exact robots directive points to the custom-domain sitemap; sitemap XML parses and lists only the four canonical pages. |
+| Structured data | PASS | JSON-LD parses; page types, unique IDs, the single LocalBusiness entity and nine-item catalogue list are consistent. No Product/Offer, reviews, hours, or unconfirmed details were added. |
+| Product catalogue | PASS | Nine existing entries, names, amounts, size text, descriptions, images, quote links and encoded WhatsApp text match `js/products.js`. |
+| JavaScript-independent content | PASS | Homepage featured cards and all nine Doors cards are present in the initial HTML; browser checks with JavaScript disabled can read names and prices. |
+| Category coverage | PASS | Six category summaries and links point to the corresponding catalogue cards. |
+| Internal links and assets | PASS | Local page links, fragment targets, CSS/JS, original JPEGs and WebP variants resolve. |
+| Contact form | PASS | Empty-form validation, prepared inquiry text, WhatsApp/Gmail hand-off links and `mailto:` fallback checked. Nothing is reported as automatically sent. |
+| Product details | PASS | Product dialog opens with the gate price shown as “Price on request,” exact size text, correct image source and quote route. |
+| Images | PASS | Original homepage photo remains full and uncropped, caption is below/outside it, WebP loads in both browsers, and JPEG fallbacks remain. |
+| Responsive layout | PASS | No horizontal overflow across all four pages at 320, 375, 425, 768, 1024 and 1366 px in Chromium and Firefox. |
+| Runtime/network | PASS | No JavaScript/page errors or failed first-party browser requests during the stable-page test. |
+| Deployment domain | PASS | `CNAME` still contains `alkawkabalmassidoors.com`; no DNS files or settings were changed. |
+| Googlebot User-Agent | PASS, limited | A local request with the literal `Googlebot` User-Agent returned HTTP 200. This does not confirm Google's real crawler or indexing. |
 
-## Lighthouse results
-
-Lighthouse was run against the local package with mobile emulation. Scores are out of 100. The table shows the latest recorded run for each page.
+## Lighthouse (local mobile lab run)
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---:|---:|---:|---:|
-| Home | 100 | 100 | 100 | 100 |
+| Home | 99 | 100 | 100 | 100 |
 | About | 100 | 100 | 100 | 100 |
-| Doors | 98 | 100 | 100 | 100 |
+| Doors | 100 | 100 | 100 | 100 |
 | Contact | 100 | 100 | 100 | 100 |
 
-The table shows the latest complete four-page run. Lighthouse Performance varied between repeated Home runs (78–100); this timing-sensitive score is recorded as measured. Accessibility, Best Practices and SEO scored 100 on each page.
+Lighthouse still lists potential savings for compression/cache headers, CSS/JavaScript minification and some image sizing. These results came from a local Python static server; its response headers differ from production GitHub Pages. They are not field performance data or ranking scores.
 
-## Testing limits
+## Public-site baseline checked separately
 
-- WhatsApp, Gmail and Google Maps destination clicks were checked with controlled browser stubs. No real message or email was sent, and no external map navigation was completed during the automated test.
-- The copy button used a controlled test clipboard; the host computer’s clipboard was not changed.
-- Gmail compose requires the visitor to sign in if they are not already signed in. The `mailto:` alternative depends on the visitor’s device settings.
-- No manual screen-reader or physical-device test was performed.
-- The Aluminum Main Gate has no supplied AED price, so it is shown as “Price on request”.
-- The custom domain is inactive. This package intentionally has no `CNAME`; these changes still need to be copied into the existing repository and pushed to publish them.
+Before this package is deployed, the live site was checked read-only:
+
+- Home, About, Doors, Contact, `robots.txt` and `sitemap.xml` returned HTTP 200.
+- HTTP and `www` variants redirected to the non-`www` HTTPS root with one 301 hop.
+- The live robots file and valid sitemap still pointed to `jd577.github.io`, not the custom domain.
+- Live canonical tags also used the GitHub Pages host.
+- The raw live homepage and Doors HTML had no product cards; JavaScript built them after load.
+- `/index.html` returned the same homepage body as `/` with HTTP 200; it was not separately redirected.
+- A literal `Googlebot` User-Agent received the same raw page body as a standard User-Agent. This is not evidence of an actual Google crawl.
+- 13 unique first-party resources/URLs fetched from the live pages returned HTTP 200. Live responsive checks passed 50/50 across Chromium/Firefox and six viewport widths.
+
+See `SEO_AUDIT_REPORT.md` for the detailed findings, new crawler-file contents and deployment steps.
+
+## Test limitations and owner checks
+
+- All package tests were local. The SEO update has not been pushed or tested on the deployed version.
+- Googlebot's real crawler IPs, Google Search Console coverage, indexing, and rankings were not verified. Search Console verification and sitemap submission remain owner tasks.
+- The Google Maps links are searches, not a verified location pin. Confirm the exact Shop 13B unit before treating it as a precise address.
+- Confirm that the existing free site-visit/door-handle promotional copy is still valid before republishing.
+- WhatsApp, Gmail and Maps destinations were tested for link format or with controlled browser stubs; no real message or email was sent and no account sign-in was performed.
+- No physical-device or manual screen-reader test was performed.
+- The two sliding-door JPEG files are identical; the single-door listing identifies its image as a representative sample.
+
+## Deployment status
+
+The existing `CNAME` is preserved, and the package is ready for review in the current GitHub repository. **No Git push, DNS change, Search Console setup, Google Business Profile action or deployment was performed by these tests.**

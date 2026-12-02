@@ -1,2318 +1,1637 @@
-[
-  {
-    "id": "CH-LOAD-index.html",
-    "area": "Loading",
-    "scenario": "Load index.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-ADDRESS-index.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in index.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-EMAIL-index.html",
-    "area": "Contact",
-    "scenario": "Footer email on index.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-MAP-index.html",
-    "area": "Location",
-    "scenario": "Shop address in index.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-LOAD-about.html",
-    "area": "Loading",
-    "scenario": "Load about.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-ADDRESS-about.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in about.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-EMAIL-about.html",
-    "area": "Contact",
-    "scenario": "Footer email on about.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-MAP-about.html",
-    "area": "Location",
-    "scenario": "Shop address in about.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-LOAD-doors.html",
-    "area": "Loading",
-    "scenario": "Load doors.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-ADDRESS-doors.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in doors.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-EMAIL-doors.html",
-    "area": "Contact",
-    "scenario": "Footer email on doors.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-MAP-doors.html",
-    "area": "Location",
-    "scenario": "Shop address in doors.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-LOAD-contact.html",
-    "area": "Loading",
-    "scenario": "Load contact.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-ADDRESS-contact.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in contact.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-EMAIL-contact.html",
-    "area": "Contact",
-    "scenario": "Footer email on contact.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-MAP-contact.html",
-    "area": "Location",
-    "scenario": "Shop address in contact.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-CONSOLE",
-    "area": "Browser console",
-    "scenario": "No console/page errors on all four pages",
-    "expected": "No errors",
-    "actual": "No errors",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NETWORK",
-    "area": "Network",
-    "scenario": "No failed local requests on all four pages",
-    "expected": "No failed requests",
-    "actual": "No failed requests",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HERO-FULL",
-    "area": "Images",
-    "scenario": "Homepage uses the complete original photo without cropping",
-    "expected": "588x1050 original crop (UI only) + object-fit contain",
-    "actual": {
-      "w": 588,
-      "h": 1050,
-      "fit": "contain"
+{
+  "date": "2026-11-26",
+  "target": "http://127.0.0.1:8080",
+  "scope": "local package; no live-site deployment performed",
+  "total": 167,
+  "passed": 167,
+  "failed": 0,
+  "results": [
+    {
+      "id": "DATA-COUNT",
+      "area": "Products",
+      "expected": 9,
+      "actual": 9,
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HERO-CAPTION",
-    "area": "Home",
-    "scenario": "Hero caption is readable below the image, without decorative overlap",
-    "expected": "static caption below image",
-    "actual": {
-      "position": "static",
-      "top": 800.984375,
-      "bottom": 788.1875
+    {
+      "id": "DATA-PRICES",
+      "area": "Products",
+      "expected": {
+        "Cast Aluminum Door": [
+          "AED 1,200",
+          "per square meter"
+        ],
+        "Aluminum Main Gate": [
+          "Price on request",
+          ""
+        ],
+        "WPC Doors (Simple)": [
+          "AED 1,200",
+          ""
+        ],
+        "WPC Doors (Long Sheet Both Sides)": [
+          "AED 1,300",
+          ""
+        ],
+        "Simple Aluminum Door": [
+          "AED 900",
+          ""
+        ],
+        "Folding Door": [
+          "AED 1,800",
+          ""
+        ],
+        "Hidden Door": [
+          "AED 2,500",
+          ""
+        ],
+        "Sliding Door Single": [
+          "AED 1,800",
+          ""
+        ],
+        "Sliding Door Double": [
+          "AED 3,000",
+          ""
+        ]
+      },
+      "actual": {
+        "Cast Aluminum Door": [
+          "AED 1,200",
+          "per square meter"
+        ],
+        "Aluminum Main Gate": [
+          "Price on request",
+          ""
+        ],
+        "WPC Doors (Simple)": [
+          "AED 1,200",
+          ""
+        ],
+        "WPC Doors (Long Sheet Both Sides)": [
+          "AED 1,300",
+          ""
+        ],
+        "Simple Aluminum Door": [
+          "AED 900",
+          ""
+        ],
+        "Folding Door": [
+          "AED 1,800",
+          ""
+        ],
+        "Hidden Door": [
+          "AED 2,500",
+          ""
+        ],
+        "Sliding Door Single": [
+          "AED 1,800",
+          ""
+        ],
+        "Sliding Door Double": [
+          "AED 3,000",
+          ""
+        ]
+      },
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-ADDRESS",
-    "area": "Location",
-    "scenario": "Home address appears below the business name and opens Maps in a new tab",
-    "expected": "Exact shop address + maps link target=_blank",
-    "actual": "Shop 13B, Union Mall, Sharjah \u2197 Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea. / https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-SERVICE-LINE",
-    "area": "Home",
-    "scenario": "Supply and installation line is directly beneath the home address",
-    "expected": "Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea.",
-    "actual": "Shop 13B, Union Mall, Sharjah \u2197 Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-MAP-CLICK",
-    "area": "Location",
-    "scenario": "Clicking the homepage address opens Maps in another tab",
-    "expected": "Google Maps search URL in popup",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NAV-Home",
-    "area": "Navigation",
-    "scenario": "Navigation link Home",
-    "expected": "index.html",
-    "actual": "index.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NAV-About Us",
-    "area": "Navigation",
-    "scenario": "Navigation link About Us",
-    "expected": "about.html",
-    "actual": "about.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NAV-Our Doors",
-    "area": "Navigation",
-    "scenario": "Navigation link Our Doors",
-    "expected": "doors.html",
-    "actual": "doors.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NAV-Contact Us",
-    "area": "Navigation",
-    "scenario": "Navigation link Contact Us",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-LOGO-HREF",
-    "area": "Navigation",
-    "scenario": "Logo returns to homepage",
-    "expected": "index.html",
-    "actual": "index.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-NAV-CLICK",
-    "area": "Navigation",
-    "scenario": "Click Our Doors navigation",
-    "expected": "doors.html loaded",
-    "actual": "http://127.0.0.1:8080/doors.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-CURRENT",
-    "area": "Navigation",
-    "scenario": "Active page marked with aria-current",
-    "expected": "Our Doors",
-    "actual": "OUR DOORS",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FOOTER-LINKS",
-    "area": "Navigation",
-    "scenario": "Footer contains all four page links",
-    "expected": "Home, About, Doors, Contact present",
-    "actual": "index.html, about.html, doors.html, contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PRODUCT-COUNT",
-    "area": "Products",
-    "scenario": "Product catalogue displays nine products including Aluminum Main Gate",
-    "expected": "9",
-    "actual": "9",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PRICE-NOTE",
-    "area": "Products",
-    "scenario": "New customer-supplied pricing note appears before the catalogue; old note is removed",
-    "expected": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "actual": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DOORS-OFFER",
-    "area": "Products",
-    "scenario": "Catalogue special offer and quote CTA",
-    "expected": "Free site visit for measurements + free door handles; quote leads to contact.html",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DOORS-SAMPLE-NOTE",
-    "area": "Products",
-    "scenario": "Catalogue clarifies door photos are samples and offers WhatsApp/shop map link",
-    "expected": "Note + correct WhatsApp and Google Maps links opening new tabs",
-    "actual": "Note: These are only sample designs for each door type. If you want more designs for a specific door, please contact us on WhatsApp or visit us at our shop, Shop 13B, Union Mall, Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-1",
-    "area": "Products",
-    "scenario": "Product 1 name and price",
-    "expected": "Cast Aluminum Door / AED 1,200 per square meter",
-    "actual": "Cast Aluminum Door / AED 1,200 per square meter",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-1",
-    "area": "Products",
-    "scenario": "Cast Aluminum Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-2",
-    "area": "Products",
-    "scenario": "Product 2 name and price",
-    "expected": "Aluminum Main Gate / Price on request",
-    "actual": "Aluminum Main Gate / Price on request",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-2",
-    "area": "Products",
-    "scenario": "Aluminum Main Gate shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-3",
-    "area": "Products",
-    "scenario": "Product 3 name and price",
-    "expected": "WPC Doors (Simple) / AED 1,200",
-    "actual": "WPC Doors (Simple) / AED 1,200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-3",
-    "area": "Products",
-    "scenario": "WPC Doors (Simple) shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-4",
-    "area": "Products",
-    "scenario": "Product 4 name and price",
-    "expected": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
-    "actual": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-4",
-    "area": "Products",
-    "scenario": "WPC Doors (Long Sheet Both Sides) shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-5",
-    "area": "Products",
-    "scenario": "Product 5 name and price",
-    "expected": "Simple Aluminum Door / AED 900",
-    "actual": "Simple Aluminum Door / AED 900",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-5",
-    "area": "Products",
-    "scenario": "Simple Aluminum Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-6",
-    "area": "Products",
-    "scenario": "Product 6 name and price",
-    "expected": "Folding Door / AED 1,800",
-    "actual": "Folding Door / AED 1,800",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-6",
-    "area": "Products",
-    "scenario": "Folding Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-7",
-    "area": "Products",
-    "scenario": "Product 7 name and price",
-    "expected": "Hidden Door / AED 2,500",
-    "actual": "Hidden Door / AED 2,500",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-7",
-    "area": "Products",
-    "scenario": "Hidden Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-8",
-    "area": "Products",
-    "scenario": "Product 8 name and price",
-    "expected": "Sliding Door Single / AED 1,800",
-    "actual": "Sliding Door Single / AED 1,800",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-8",
-    "area": "Products",
-    "scenario": "Sliding Door Single shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-9",
-    "area": "Products",
-    "scenario": "Product 9 name and price",
-    "expected": "Sliding Door Double / AED 3,000",
-    "actual": "Sliding Door Double / AED 3,000",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SIZE-9",
-    "area": "Products",
-    "scenario": "Sliding Door Double shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-IMAGES",
-    "area": "Images",
-    "scenario": "All nine product images including the supplied main gate load with meaningful alt text",
-    "expected": "9 loaded with alt",
-    "actual": "9 loaded, 9 with alt",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-PROD-FULL-FRAME",
-    "area": "Images",
-    "scenario": "All product photos use contain rather than crop",
-    "expected": "9 photos use object-fit: contain",
-    "actual": [
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain"
-    ],
-    "status": "PASS"
-  },
-  {
-    "id": "CH-GATE-IMAGE",
-    "area": "Images",
-    "scenario": "New main-gate card uses the user-supplied photo with alt text",
-    "expected": "798x720 image with descriptive alt",
-    "actual": {
-      "width": 798,
-      "height": 720,
-      "alt": "Black double-leaf aluminum main gate with ornate gold-colored details at a cream-colored entrance"
+    {
+      "id": "DATA-SIZE",
+      "area": "Products",
+      "expected": "Size: Standard & Custom Sizes on all nine products",
+      "actual": [
+        "Standard & Custom Sizes"
+      ],
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-1",
-    "area": "WhatsApp",
-    "scenario": "Product 1 inquiry message names the product",
-    "expected": "Contains Cast Aluminum Door",
-    "actual": "Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-1",
-    "area": "Products",
-    "scenario": "Product 1 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-2",
-    "area": "WhatsApp",
-    "scenario": "Product 2 inquiry message names the product",
-    "expected": "Contains Aluminum Main Gate",
-    "actual": "Hello, I am interested in your Aluminum Main Gate. Please share the price and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-2",
-    "area": "Products",
-    "scenario": "Product 2 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-3",
-    "area": "WhatsApp",
-    "scenario": "Product 3 inquiry message names the product",
-    "expected": "Contains WPC Doors (Simple)",
-    "actual": "Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-3",
-    "area": "Products",
-    "scenario": "Product 3 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-4",
-    "area": "WhatsApp",
-    "scenario": "Product 4 inquiry message names the product",
-    "expected": "Contains WPC Doors (Long Sheet Both Sides)",
-    "actual": "Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-4",
-    "area": "Products",
-    "scenario": "Product 4 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-5",
-    "area": "WhatsApp",
-    "scenario": "Product 5 inquiry message names the product",
-    "expected": "Contains Simple Aluminum Door",
-    "actual": "Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-5",
-    "area": "Products",
-    "scenario": "Product 5 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-6",
-    "area": "WhatsApp",
-    "scenario": "Product 6 inquiry message names the product",
-    "expected": "Contains Folding Door",
-    "actual": "Hello, I am interested in your Folding Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-6",
-    "area": "Products",
-    "scenario": "Product 6 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-7",
-    "area": "WhatsApp",
-    "scenario": "Product 7 inquiry message names the product",
-    "expected": "Contains Hidden Door",
-    "actual": "Hello, I am interested in your Hidden Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-7",
-    "area": "Products",
-    "scenario": "Product 7 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-8",
-    "area": "WhatsApp",
-    "scenario": "Product 8 inquiry message names the product",
-    "expected": "Contains Sliding Door Single",
-    "actual": "Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-8",
-    "area": "Products",
-    "scenario": "Product 8 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-9",
-    "area": "WhatsApp",
-    "scenario": "Product 9 inquiry message names the product",
-    "expected": "Contains Sliding Door Double",
-    "actual": "Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-9",
-    "area": "Products",
-    "scenario": "Product 9 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-QUOTE-CLICK",
-    "area": "Products",
-    "scenario": "Request a Quote click opens Contact Us",
-    "expected": "contact.html",
-    "actual": "http://127.0.0.1:8080/contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DIALOG-OPEN",
-    "area": "Products",
-    "scenario": "View Details opens product dialog",
-    "expected": "Dialog visible with correct title and size",
-    "actual": "True / Cast Aluminum Door / Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DIALOG-CLOSE",
-    "area": "Products",
-    "scenario": "Dialog close button works",
-    "expected": "Dialog hidden",
-    "actual": "False",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DIALOG-QUOTE",
-    "area": "Products",
-    "scenario": "Dialog Request a Quote opens Contact Us",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-GATE-DIALOG",
-    "area": "Products",
-    "scenario": "Main gate dialog shows the supplied photo, quote status and size line",
-    "expected": "Aluminum Main Gate / Price on request / required size line",
-    "actual": "Aluminum Main Gate / Price on request / Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-CLICK",
-    "area": "WhatsApp",
-    "scenario": "Clicking product inquiry opens correct WhatsApp URL",
-    "expected": "https://wa.me/971582360038?text=...Cast Aluminum Door...",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20am%20interested%20in%20your%20Cast%20Aluminum%20Door.%20Please%20share%20",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-OFFER",
-    "area": "Home",
-    "scenario": "Homepage special offer and quote CTA",
-    "expected": "Free site visit + free door handles; quote opens contact",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-SAMPLE-NOTE",
-    "area": "Home",
-    "scenario": "Sample-photo note includes WhatsApp and shop map link",
-    "expected": "WhatsApp + Shop 13B Google Maps link opening in a new tab",
-    "actual": "Note: These are only sample designs for each door type. If you want more designs for a specific door, please contact us on WhatsApp or visit us at our shop, Shop 13B, Union Mall, Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-HOME-PRICE-NOTE",
-    "area": "Home",
-    "scenario": "Homepage pricing note appears before featured products",
-    "expected": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "actual": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FEATURED",
-    "area": "Home",
-    "scenario": "Homepage featured products render including the main gate",
-    "expected": "5 cards with details, quote and WhatsApp buttons",
-    "actual": "5",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FEATURED-QUOTE-CLICK",
-    "area": "Home",
-    "scenario": "Homepage Request a Quote opens Contact Us",
-    "expected": "contact.html",
-    "actual": "http://127.0.0.1:8080/contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-EMAIL-LINK",
-    "area": "Contact",
-    "scenario": "Email button opens Gmail compose in a new tab",
-    "expected": "Gmail compose URL + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-EMAIL-FALLBACK",
-    "area": "Contact",
-    "scenario": "Email app fallback uses official mailto",
-    "expected": "mailto:shahryarrafaqat87@gmail.com",
-    "actual": "mailto:shahryarrafaqat87@gmail.com",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-GMAIL-POPUP",
-    "area": "Contact",
-    "scenario": "Clicking Email opens Gmail in a new browser tab",
-    "expected": "New tab with Gmail compose URL",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SHOP-ADDRESS",
-    "area": "Contact",
-    "scenario": "Shop address is displayed exactly and links to Maps in a new tab",
-    "expected": "Shop 13B, Union Mall, Sharjah + maps target=_blank",
-    "actual": "Shop 13B, Union Mall, Sharjah / https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-CONTACT-MAP-CLICK",
-    "area": "Location",
-    "scenario": "Clicking contact shop address opens Google Maps in a new tab",
-    "expected": "Google Maps search URL in popup",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-SPECIAL-OFFER",
-    "area": "Contact",
-    "scenario": "Special offer is shown and CTA points to the form",
-    "expected": "Free site visit + free door handles; href #inquiry-form",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-LINK",
-    "area": "Contact",
-    "scenario": "WhatsApp button uses supplied number",
-    "expected": "https://wa.me/971582360038",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-WA-GENERAL-POPUP",
-    "area": "WhatsApp",
-    "scenario": "General WhatsApp button opens a new tab with the general message",
-    "expected": "wa.me/971582360038 with the supplied general text",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-DROPDOWN",
-    "area": "Forms",
-    "scenario": "Door Category dropdown contains all nine door types",
-    "expected": "9 types + placeholder",
-    "actual": "10 options",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-EMPTY",
-    "area": "Forms",
-    "scenario": "Empty submission shows required-field errors",
-    "expected": "5 errors, result hidden",
-    "actual": "5 errors, hidden=True",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-EMAIL",
-    "area": "Forms",
-    "scenario": "Invalid email is rejected",
-    "expected": "Email error shown",
-    "actual": "Please enter a valid email address.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-MISSING-full-name",
-    "area": "Forms",
-    "scenario": "Missing full-name is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your full name.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-MISSING-phone-number",
-    "area": "Forms",
-    "scenario": "Missing phone-number is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your phone number.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-MISSING-door-category",
-    "area": "Forms",
-    "scenario": "Missing door-category is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please choose a door category.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-MISSING-message",
-    "area": "Forms",
-    "scenario": "Missing message is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your message.",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-LONG",
-    "area": "Forms",
-    "scenario": "Very long message is limited",
-    "expected": "1200 / 1200",
-    "actual": "1200 / 1200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-SPECIAL",
-    "area": "Forms",
-    "scenario": "Special characters preserved in prepared message",
-    "expected": "Exact text in preview",
-    "actual": true,
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-RESULT",
-    "area": "Forms",
-    "scenario": "Prepared inquiry offers WhatsApp, Gmail and mail-app fallback",
-    "expected": "Correct URLs, Gmail opens new tab, no fake success",
-    "actual": "wa=True, gmail=True, target=_blank, mailto=True, status=Your inquiry is ready. Open it in WhatsApp or Gmail and pres",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-GMAIL-PREFILL",
-    "area": "Forms",
-    "scenario": "Gmail handoff includes the official recipient, subject and prepared message",
-    "expected": "to=official email; subject and body prefilled",
-    "actual": "['shahryarrafaqat87@gmail.com'], ['Door inquiry - Folding Door']",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-MAILTO-PREFILL",
-    "area": "Forms",
-    "scenario": "Email-app fallback includes the same prepared inquiry",
-    "expected": "Official recipient, subject and message",
-    "actual": "shahryarrafaqat87@gmail.com, ['Door inquiry - Folding Door']",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-ENCODE",
-    "area": "Forms",
-    "scenario": "WhatsApp inquiry URL is URL-encoded",
-    "expected": "Encoded text with % tokens",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-COPY",
-    "area": "Forms",
-    "scenario": "Copy Message button copies the prepared inquiry",
-    "expected": "Clipboard text equals preview",
-    "actual": "Hello, my name is Ahmed Khan.\nI would like to inquire about Folding Door.\n\nPhone: +971 50 123 4567\nEmail: ahmed@example.com\n\nMessage:\nNeed a <folding> door & 100% matching finish \u2014 merci! \u0627\u0631\u062f\u0648",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-FORM-CLEAR",
-    "area": "Forms",
-    "scenario": "Clear Form resets fields and hides the prepared result",
-    "expected": "Empty fields; result hidden; counter reset",
-    "actual": "True / hidden=True / counter=0 / 1200",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-MOBILE-INIT",
-    "area": "Responsive",
-    "scenario": "Mobile navigation initially closed",
-    "expected": "Hidden / aria-expanded=false",
-    "actual": "False / false",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-MOBILE-OPEN",
-    "area": "Responsive",
-    "scenario": "Mobile navigation opens",
-    "expected": "Visible / aria-expanded=true",
-    "actual": "True / true",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-MOBILE-ESC",
-    "area": "Responsive",
-    "scenario": "Escape closes mobile navigation",
-    "expected": "Hidden / aria-expanded=false",
-    "actual": "False / false",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-MOBILE-LINK",
-    "area": "Responsive",
-    "scenario": "Mobile menu link navigates and closes menu",
-    "expected": "about.html loaded, menu closed",
-    "actual": "http://127.0.0.1:8080/about.html, False",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-320-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-320-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-320-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-320-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-375-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-375-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-375-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-375-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-425-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-425-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-425-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-425-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-768-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-768-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-768-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-768-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1024-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1024-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1024-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1024-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1366-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1366-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1366-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1366-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1920-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1920-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1920-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "CH-RESP-1920-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-LOAD-index.html",
-    "area": "Loading",
-    "scenario": "Load index.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-ADDRESS-index.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in index.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-EMAIL-index.html",
-    "area": "Contact",
-    "scenario": "Footer email on index.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-MAP-index.html",
-    "area": "Location",
-    "scenario": "Shop address in index.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-LOAD-about.html",
-    "area": "Loading",
-    "scenario": "Load about.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-ADDRESS-about.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in about.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-EMAIL-about.html",
-    "area": "Contact",
-    "scenario": "Footer email on about.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-MAP-about.html",
-    "area": "Location",
-    "scenario": "Shop address in about.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-LOAD-doors.html",
-    "area": "Loading",
-    "scenario": "Load doors.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-ADDRESS-doors.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in doors.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-EMAIL-doors.html",
-    "area": "Contact",
-    "scenario": "Footer email on doors.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-MAP-doors.html",
-    "area": "Location",
-    "scenario": "Shop address in doors.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-LOAD-contact.html",
-    "area": "Loading",
-    "scenario": "Load contact.html",
-    "expected": "HTTP 200",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-ADDRESS-contact.html",
-    "area": "Contact",
-    "scenario": "Shop address shown in contact.html footer",
-    "expected": "Shop 13B, Union Mall, Sharjah",
-    "actual": "Aluminum doors and main gates, WPC, folding, hidden and sliding doors presented with clear information and direct inquiry options.\n\nEXPLORE\nHome\nAbout Us\nOur Doors\nContact Us\nCONTACT\nshahryarrafaqat87@gmail.com\n+971 58 236 0038\nShop 13B, Union Mall, Sharjah\nWEBSITE\njd577.github.io/alkawkab-al-massi-doors\nBack to top\n\n\u00a9 2026 Al Kawkab Al Massi Doors. All rights reserved.\n\nUnited Arab Emirates \u00b7 AED pricing",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-EMAIL-contact.html",
-    "area": "Contact",
-    "scenario": "Footer email on contact.html opens Gmail in a new tab",
-    "expected": "Gmail compose + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-MAP-contact.html",
-    "area": "Location",
-    "scenario": "Shop address in contact.html footer opens a Maps search in a new tab",
-    "expected": "Google Maps search URL + target=_blank",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-CONSOLE",
-    "area": "Browser console",
-    "scenario": "No console/page errors on all four pages",
-    "expected": "No errors",
-    "actual": "No errors",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NETWORK",
-    "area": "Network",
-    "scenario": "No failed local requests on all four pages",
-    "expected": "No failed requests",
-    "actual": "No failed requests",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HERO-FULL",
-    "area": "Images",
-    "scenario": "Homepage uses the complete original photo without cropping",
-    "expected": "588x1050 original crop (UI only) + object-fit contain",
-    "actual": {
-      "w": 588,
-      "h": 1050,
-      "fit": "contain"
+    {
+      "id": "DATA-CAST-ONLY-PER-SQM",
+      "area": "Products",
+      "expected": "Only Cast Aluminum Door has per-square-meter price note",
+      "actual": [
+        "Cast Aluminum Door"
+      ],
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HERO-CAPTION",
-    "area": "Home",
-    "scenario": "Hero caption is readable below the image, without decorative overlap",
-    "expected": "static caption below image",
-    "actual": {
-      "position": "static",
-      "top": 801,
-      "bottom": 788.1999969482422
+    {
+      "id": "ROBOTS-EXACT",
+      "area": "Crawlability",
+      "expected": "User-agent: *\nAllow: /\n\nSitemap: https://alkawkabalmassidoors.com/sitemap.xml\n",
+      "actual": "User-agent: *\nAllow: /\n\nSitemap: https://alkawkabalmassidoors.com/sitemap.xml\n",
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-ADDRESS",
-    "area": "Location",
-    "scenario": "Home address appears below the business name and opens Maps in a new tab",
-    "expected": "Exact shop address + maps link target=_blank",
-    "actual": "Shop 13B, Union Mall, Sharjah \u2197 Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea. / https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-SERVICE-LINE",
-    "area": "Home",
-    "scenario": "Supply and installation line is directly beneath the home address",
-    "expected": "Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea.",
-    "actual": "Shop 13B, Union Mall, Sharjah \u2197 Supply and installation of doors all over the UAE \ud83c\udde6\ud83c\uddea.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-MAP-CLICK",
-    "area": "Location",
-    "scenario": "Clicking the homepage address opens Maps in another tab",
-    "expected": "Google Maps search URL in popup",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NAV-Home",
-    "area": "Navigation",
-    "scenario": "Navigation link Home",
-    "expected": "index.html",
-    "actual": "index.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NAV-About Us",
-    "area": "Navigation",
-    "scenario": "Navigation link About Us",
-    "expected": "about.html",
-    "actual": "about.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NAV-Our Doors",
-    "area": "Navigation",
-    "scenario": "Navigation link Our Doors",
-    "expected": "doors.html",
-    "actual": "doors.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NAV-Contact Us",
-    "area": "Navigation",
-    "scenario": "Navigation link Contact Us",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-LOGO-HREF",
-    "area": "Navigation",
-    "scenario": "Logo returns to homepage",
-    "expected": "index.html",
-    "actual": "index.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-NAV-CLICK",
-    "area": "Navigation",
-    "scenario": "Click Our Doors navigation",
-    "expected": "doors.html loaded",
-    "actual": "http://127.0.0.1:8080/doors.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-CURRENT",
-    "area": "Navigation",
-    "scenario": "Active page marked with aria-current",
-    "expected": "Our Doors",
-    "actual": "OUR DOORS",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FOOTER-LINKS",
-    "area": "Navigation",
-    "scenario": "Footer contains all four page links",
-    "expected": "Home, About, Doors, Contact present",
-    "actual": "index.html, about.html, doors.html, contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PRODUCT-COUNT",
-    "area": "Products",
-    "scenario": "Product catalogue displays nine products including Aluminum Main Gate",
-    "expected": "9",
-    "actual": "9",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PRICE-NOTE",
-    "area": "Products",
-    "scenario": "New customer-supplied pricing note appears before the catalogue; old note is removed",
-    "expected": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "actual": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DOORS-OFFER",
-    "area": "Products",
-    "scenario": "Catalogue special offer and quote CTA",
-    "expected": "Free site visit for measurements + free door handles; quote leads to contact.html",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DOORS-SAMPLE-NOTE",
-    "area": "Products",
-    "scenario": "Catalogue clarifies door photos are samples and offers WhatsApp/shop map link",
-    "expected": "Note + correct WhatsApp and Google Maps links opening new tabs",
-    "actual": "Note: These are only sample designs for each door type. If you want more designs for a specific door, please contact us on WhatsApp or visit us at our shop, Shop 13B, Union Mall, Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-1",
-    "area": "Products",
-    "scenario": "Product 1 name and price",
-    "expected": "Cast Aluminum Door / AED 1,200 per square meter",
-    "actual": "Cast Aluminum Door / AED 1,200 per square meter",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-1",
-    "area": "Products",
-    "scenario": "Cast Aluminum Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-2",
-    "area": "Products",
-    "scenario": "Product 2 name and price",
-    "expected": "Aluminum Main Gate / Price on request",
-    "actual": "Aluminum Main Gate / Price on request",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-2",
-    "area": "Products",
-    "scenario": "Aluminum Main Gate shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-3",
-    "area": "Products",
-    "scenario": "Product 3 name and price",
-    "expected": "WPC Doors (Simple) / AED 1,200",
-    "actual": "WPC Doors (Simple) / AED 1,200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-3",
-    "area": "Products",
-    "scenario": "WPC Doors (Simple) shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-4",
-    "area": "Products",
-    "scenario": "Product 4 name and price",
-    "expected": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
-    "actual": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-4",
-    "area": "Products",
-    "scenario": "WPC Doors (Long Sheet Both Sides) shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-5",
-    "area": "Products",
-    "scenario": "Product 5 name and price",
-    "expected": "Simple Aluminum Door / AED 900",
-    "actual": "Simple Aluminum Door / AED 900",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-5",
-    "area": "Products",
-    "scenario": "Simple Aluminum Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-6",
-    "area": "Products",
-    "scenario": "Product 6 name and price",
-    "expected": "Folding Door / AED 1,800",
-    "actual": "Folding Door / AED 1,800",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-6",
-    "area": "Products",
-    "scenario": "Folding Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-7",
-    "area": "Products",
-    "scenario": "Product 7 name and price",
-    "expected": "Hidden Door / AED 2,500",
-    "actual": "Hidden Door / AED 2,500",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-7",
-    "area": "Products",
-    "scenario": "Hidden Door shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-8",
-    "area": "Products",
-    "scenario": "Product 8 name and price",
-    "expected": "Sliding Door Single / AED 1,800",
-    "actual": "Sliding Door Single / AED 1,800",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-8",
-    "area": "Products",
-    "scenario": "Sliding Door Single shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-9",
-    "area": "Products",
-    "scenario": "Product 9 name and price",
-    "expected": "Sliding Door Double / AED 3,000",
-    "actual": "Sliding Door Double / AED 3,000",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SIZE-9",
-    "area": "Products",
-    "scenario": "Sliding Door Double shows the required standard/custom sizes line",
-    "expected": "Size: Standard & Custom Sizes",
-    "actual": "Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-IMAGES",
-    "area": "Images",
-    "scenario": "All nine product images including the supplied main gate load with meaningful alt text",
-    "expected": "9 loaded with alt",
-    "actual": "9 loaded, 9 with alt",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-PROD-FULL-FRAME",
-    "area": "Images",
-    "scenario": "All product photos use contain rather than crop",
-    "expected": "9 photos use object-fit: contain",
-    "actual": [
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain",
-      "contain"
-    ],
-    "status": "PASS"
-  },
-  {
-    "id": "FF-GATE-IMAGE",
-    "area": "Images",
-    "scenario": "New main-gate card uses the user-supplied photo with alt text",
-    "expected": "798x720 image with descriptive alt",
-    "actual": {
-      "width": 798,
-      "height": 720,
-      "alt": "Black double-leaf aluminum main gate with ornate gold-colored details at a cream-colored entrance"
+    {
+      "id": "SITEMAP-XML",
+      "area": "Crawlability",
+      "expected": "Valid sitemap.org XML",
+      "actual": "valid XML",
+      "status": "PASS"
     },
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-1",
-    "area": "WhatsApp",
-    "scenario": "Product 1 inquiry message names the product",
-    "expected": "Contains Cast Aluminum Door",
-    "actual": "Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-1",
-    "area": "Products",
-    "scenario": "Product 1 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-2",
-    "area": "WhatsApp",
-    "scenario": "Product 2 inquiry message names the product",
-    "expected": "Contains Aluminum Main Gate",
-    "actual": "Hello, I am interested in your Aluminum Main Gate. Please share the price and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-2",
-    "area": "Products",
-    "scenario": "Product 2 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-3",
-    "area": "WhatsApp",
-    "scenario": "Product 3 inquiry message names the product",
-    "expected": "Contains WPC Doors (Simple)",
-    "actual": "Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-3",
-    "area": "Products",
-    "scenario": "Product 3 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-4",
-    "area": "WhatsApp",
-    "scenario": "Product 4 inquiry message names the product",
-    "expected": "Contains WPC Doors (Long Sheet Both Sides)",
-    "actual": "Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-4",
-    "area": "Products",
-    "scenario": "Product 4 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-5",
-    "area": "WhatsApp",
-    "scenario": "Product 5 inquiry message names the product",
-    "expected": "Contains Simple Aluminum Door",
-    "actual": "Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-5",
-    "area": "Products",
-    "scenario": "Product 5 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-6",
-    "area": "WhatsApp",
-    "scenario": "Product 6 inquiry message names the product",
-    "expected": "Contains Folding Door",
-    "actual": "Hello, I am interested in your Folding Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-6",
-    "area": "Products",
-    "scenario": "Product 6 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-7",
-    "area": "WhatsApp",
-    "scenario": "Product 7 inquiry message names the product",
-    "expected": "Contains Hidden Door",
-    "actual": "Hello, I am interested in your Hidden Door. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-7",
-    "area": "Products",
-    "scenario": "Product 7 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-8",
-    "area": "WhatsApp",
-    "scenario": "Product 8 inquiry message names the product",
-    "expected": "Contains Sliding Door Single",
-    "actual": "Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-8",
-    "area": "Products",
-    "scenario": "Product 8 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-9",
-    "area": "WhatsApp",
-    "scenario": "Product 9 inquiry message names the product",
-    "expected": "Contains Sliding Door Double",
-    "actual": "Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-9",
-    "area": "Products",
-    "scenario": "Product 9 Request a Quote link",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-QUOTE-CLICK",
-    "area": "Products",
-    "scenario": "Request a Quote click opens Contact Us",
-    "expected": "contact.html",
-    "actual": "http://127.0.0.1:8080/contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DIALOG-OPEN",
-    "area": "Products",
-    "scenario": "View Details opens product dialog",
-    "expected": "Dialog visible with correct title and size",
-    "actual": "True / Cast Aluminum Door / Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DIALOG-CLOSE",
-    "area": "Products",
-    "scenario": "Dialog close button works",
-    "expected": "Dialog hidden",
-    "actual": "False",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DIALOG-QUOTE",
-    "area": "Products",
-    "scenario": "Dialog Request a Quote opens Contact Us",
-    "expected": "contact.html",
-    "actual": "contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-GATE-DIALOG",
-    "area": "Products",
-    "scenario": "Main gate dialog shows the supplied photo, quote status and size line",
-    "expected": "Aluminum Main Gate / Price on request / required size line",
-    "actual": "Aluminum Main Gate / Price on request / Size: Standard & Custom Sizes",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-CLICK",
-    "area": "WhatsApp",
-    "scenario": "Clicking product inquiry opens correct WhatsApp URL",
-    "expected": "https://wa.me/971582360038?text=...Cast Aluminum Door...",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20am%20interested%20in%20your%20Cast%20Aluminum%20Door.%20Please%20share%20",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-OFFER",
-    "area": "Home",
-    "scenario": "Homepage special offer and quote CTA",
-    "expected": "Free site visit + free door handles; quote opens contact",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-SAMPLE-NOTE",
-    "area": "Home",
-    "scenario": "Sample-photo note includes WhatsApp and shop map link",
-    "expected": "WhatsApp + Shop 13B Google Maps link opening in a new tab",
-    "actual": "Note: These are only sample designs for each door type. If you want more designs for a specific door, please contact us on WhatsApp or visit us at our shop, Shop 13B, Union Mall, Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-HOME-PRICE-NOTE",
-    "area": "Home",
-    "scenario": "Homepage pricing note appears before featured products",
-    "expected": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "actual": "Prices can be negotiable on the basis of number of doors you ordered. & Prices might be vary for the states other than Sharjah.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FEATURED",
-    "area": "Home",
-    "scenario": "Homepage featured products render including the main gate",
-    "expected": "5 cards with details, quote and WhatsApp buttons",
-    "actual": "5",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FEATURED-QUOTE-CLICK",
-    "area": "Home",
-    "scenario": "Homepage Request a Quote opens Contact Us",
-    "expected": "contact.html",
-    "actual": "http://127.0.0.1:8080/contact.html",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-EMAIL-LINK",
-    "area": "Contact",
-    "scenario": "Email button opens Gmail compose in a new tab",
-    "expected": "Gmail compose URL + target=_blank",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-EMAIL-FALLBACK",
-    "area": "Contact",
-    "scenario": "Email app fallback uses official mailto",
-    "expected": "mailto:shahryarrafaqat87@gmail.com",
-    "actual": "mailto:shahryarrafaqat87@gmail.com",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-GMAIL-POPUP",
-    "area": "Contact",
-    "scenario": "Clicking Email opens Gmail in a new browser tab",
-    "expected": "New tab with Gmail compose URL",
-    "actual": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SHOP-ADDRESS",
-    "area": "Contact",
-    "scenario": "Shop address is displayed exactly and links to Maps in a new tab",
-    "expected": "Shop 13B, Union Mall, Sharjah + maps target=_blank",
-    "actual": "Shop 13B, Union Mall, Sharjah / https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE / _blank",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-CONTACT-MAP-CLICK",
-    "area": "Location",
-    "scenario": "Clicking contact shop address opens Google Maps in a new tab",
-    "expected": "Google Maps search URL in popup",
-    "actual": "https://www.google.com/maps/search/?api=1&query=Shop%2013B%2C%20Union%20Mall%2C%20Sharjah%2C%20UAE",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-SPECIAL-OFFER",
-    "area": "Contact",
-    "scenario": "Special offer is shown and CTA points to the form",
-    "expected": "Free site visit + free door handles; href #inquiry-form",
-    "actual": "SPECIAL OFFER Free site visit for measurements + free door handles. REQUEST A QUOTE",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-LINK",
-    "area": "Contact",
-    "scenario": "WhatsApp button uses supplied number",
-    "expected": "https://wa.me/971582360038",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-WA-GENERAL-POPUP",
-    "area": "WhatsApp",
-    "scenario": "General WhatsApp button opens a new tab with the general message",
-    "expected": "wa.me/971582360038 with the supplied general text",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-DROPDOWN",
-    "area": "Forms",
-    "scenario": "Door Category dropdown contains all nine door types",
-    "expected": "9 types + placeholder",
-    "actual": "10 options",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-EMPTY",
-    "area": "Forms",
-    "scenario": "Empty submission shows required-field errors",
-    "expected": "5 errors, result hidden",
-    "actual": "5 errors, hidden=True",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-EMAIL",
-    "area": "Forms",
-    "scenario": "Invalid email is rejected",
-    "expected": "Email error shown",
-    "actual": "Please enter a valid email address.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-MISSING-full-name",
-    "area": "Forms",
-    "scenario": "Missing full-name is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your full name.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-MISSING-phone-number",
-    "area": "Forms",
-    "scenario": "Missing phone-number is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your phone number.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-MISSING-door-category",
-    "area": "Forms",
-    "scenario": "Missing door-category is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please choose a door category.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-MISSING-message",
-    "area": "Forms",
-    "scenario": "Missing message is rejected",
-    "expected": "Field-specific error shown",
-    "actual": "Please enter your message.",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-LONG",
-    "area": "Forms",
-    "scenario": "Very long message is limited",
-    "expected": "1200 / 1200",
-    "actual": "1200 / 1200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-SPECIAL",
-    "area": "Forms",
-    "scenario": "Special characters preserved in prepared message",
-    "expected": "Exact text in preview",
-    "actual": true,
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-RESULT",
-    "area": "Forms",
-    "scenario": "Prepared inquiry offers WhatsApp, Gmail and mail-app fallback",
-    "expected": "Correct URLs, Gmail opens new tab, no fake success",
-    "actual": "wa=True, gmail=True, target=_blank, mailto=True, status=Your inquiry is ready. Open it in WhatsApp or Gmail and pres",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-GMAIL-PREFILL",
-    "area": "Forms",
-    "scenario": "Gmail handoff includes the official recipient, subject and prepared message",
-    "expected": "to=official email; subject and body prefilled",
-    "actual": "['shahryarrafaqat87@gmail.com'], ['Door inquiry - Folding Door']",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-MAILTO-PREFILL",
-    "area": "Forms",
-    "scenario": "Email-app fallback includes the same prepared inquiry",
-    "expected": "Official recipient, subject and message",
-    "actual": "shahryarrafaqat87@gmail.com, ['Door inquiry - Folding Door']",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-ENCODE",
-    "area": "Forms",
-    "scenario": "WhatsApp inquiry URL is URL-encoded",
-    "expected": "Encoded text with % tokens",
-    "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-COPY",
-    "area": "Forms",
-    "scenario": "Copy Message button copies the prepared inquiry",
-    "expected": "Clipboard text equals preview",
-    "actual": "Hello, my name is Ahmed Khan.\nI would like to inquire about Folding Door.\n\nPhone: +971 50 123 4567\nEmail: ahmed@example.com\n\nMessage:\nNeed a <folding> door & 100% matching finish \u2014 merci! \u0627\u0631\u062f\u0648",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-FORM-CLEAR",
-    "area": "Forms",
-    "scenario": "Clear Form resets fields and hides the prepared result",
-    "expected": "Empty fields; result hidden; counter reset",
-    "actual": "True / hidden=True / counter=0 / 1200",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-MOBILE-INIT",
-    "area": "Responsive",
-    "scenario": "Mobile navigation initially closed",
-    "expected": "Hidden / aria-expanded=false",
-    "actual": "False / false",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-MOBILE-OPEN",
-    "area": "Responsive",
-    "scenario": "Mobile navigation opens",
-    "expected": "Visible / aria-expanded=true",
-    "actual": "True / true",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-MOBILE-ESC",
-    "area": "Responsive",
-    "scenario": "Escape closes mobile navigation",
-    "expected": "Hidden / aria-expanded=false",
-    "actual": "False / false",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-MOBILE-LINK",
-    "area": "Responsive",
-    "scenario": "Mobile menu link navigates and closes menu",
-    "expected": "about.html loaded, menu closed",
-    "actual": "http://127.0.0.1:8080/about.html, False",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-320-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-320-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-320-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-320-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 320px has no horizontal overflow",
-    "expected": "scrollWidth <= 320",
-    "actual": "320",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-375-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-375-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-375-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-375-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 375px has no horizontal overflow",
-    "expected": "scrollWidth <= 375",
-    "actual": "375",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-425-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-425-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-425-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-425-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 425px has no horizontal overflow",
-    "expected": "scrollWidth <= 425",
-    "actual": "425",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-768-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-768-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-768-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-768-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 768px has no horizontal overflow",
-    "expected": "scrollWidth <= 768",
-    "actual": "768",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1024-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1024-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1024-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1024-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1024px has no horizontal overflow",
-    "expected": "scrollWidth <= 1024",
-    "actual": "1024",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1366-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1366-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1366-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1366-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1366px has no horizontal overflow",
-    "expected": "scrollWidth <= 1366",
-    "actual": "1366",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1920-index.html",
-    "area": "Responsive",
-    "scenario": "index.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1920-about.html",
-    "area": "Responsive",
-    "scenario": "about.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1920-doors.html",
-    "area": "Responsive",
-    "scenario": "doors.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "FF-RESP-1920-contact.html",
-    "area": "Responsive",
-    "scenario": "contact.html at 1920px has no horizontal overflow",
-    "expected": "scrollWidth <= 1920",
-    "actual": "1920",
-    "status": "PASS"
-  },
-  {
-    "id": "DEP-CNAME",
-    "area": "Deployment",
-    "scenario": "CNAME intentionally omitted in GitHub-only mode",
-    "expected": "HTTP 404 (file absent)",
-    "actual": "HTTP 0",
-    "status": "PASS"
-  },
-  {
-    "id": "DEP-ROBOTS",
-    "area": "Deployment",
-    "scenario": "/robots.txt served correctly",
-    "expected": "HTTP 200 with expected content",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "DEP-SITEMAP",
-    "area": "Deployment",
-    "scenario": "/sitemap.xml served correctly",
-    "expected": "HTTP 200 with expected content",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  },
-  {
-    "id": "DEP-FAVICON",
-    "area": "Deployment",
-    "scenario": "/favicon.ico served correctly",
-    "expected": "HTTP 200 with expected content",
-    "actual": "HTTP 200",
-    "status": "PASS"
-  }
-]
+    {
+      "id": "SITEMAP-URLS",
+      "area": "Crawlability",
+      "expected": [
+        "https://alkawkabalmassidoors.com/",
+        "https://alkawkabalmassidoors.com/about.html",
+        "https://alkawkabalmassidoors.com/doors.html",
+        "https://alkawkabalmassidoors.com/contact.html"
+      ],
+      "actual": [
+        "https://alkawkabalmassidoors.com/",
+        "https://alkawkabalmassidoors.com/about.html",
+        "https://alkawkabalmassidoors.com/doors.html",
+        "https://alkawkabalmassidoors.com/contact.html"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SITEMAP-NO-OLD-HOST",
+      "area": "Crawlability",
+      "expected": "No jd577.github.io URLs",
+      "actual": [
+        "https://alkawkabalmassidoors.com/",
+        "https://alkawkabalmassidoors.com/about.html",
+        "https://alkawkabalmassidoors.com/doors.html",
+        "https://alkawkabalmassidoors.com/contact.html"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "META-TITLE-index.html",
+      "area": "Metadata",
+      "expected": "One unique non-empty title",
+      "actual": "Al Kawkab Al Massi Doors | Door Supplier in Sharjah",
+      "status": "PASS"
+    },
+    {
+      "id": "META-DESC-index.html",
+      "area": "Metadata",
+      "expected": "One useful unique description under 180 characters",
+      "actual": "Al Kawkab Al Massi Doors supplies aluminium doors and gates, WPC, folding, hidden and sliding doors across Sharjah and the UAE. Browse samples and request a quote.",
+      "status": "PASS"
+    },
+    {
+      "id": "META-ROBOTS-index.html",
+      "area": "Indexability",
+      "expected": "index, follow, max-image-preview:large",
+      "actual": [
+        "index, follow, max-image-preview:large"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CANONICAL-index.html",
+      "area": "Canonicalization",
+      "expected": "https://alkawkabalmassidoors.com/",
+      "actual": "https://alkawkabalmassidoors.com/",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-URL-index.html",
+      "area": "Metadata",
+      "expected": "https://alkawkabalmassidoors.com/",
+      "actual": "https://alkawkabalmassidoors.com/",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-SOCIAL-index.html",
+      "area": "Metadata",
+      "expected": "Unique title/description/image and one canonical social URL",
+      "actual": {
+        "og:title": 1,
+        "og:description": 1,
+        "og:image": 1,
+        "og:url": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "TWITTER-index.html",
+      "area": "Metadata",
+      "expected": "summary_large_image plus title, description and image",
+      "actual": [
+        "summary_large_image",
+        "Al Kawkab Al Massi Doors | Door Supplier in Sharjah",
+        "Explore aluminium doors and gates, WPC, folding, hidden and sliding door samples from our Sharjah shop. Supply and installation across the UAE.",
+        "https://alkawkabalmassidoors.com/assets/images/banners/hero-cast-aluminum-door.jpg",
+        "Bronze cast aluminum double entry doors with slim vertical handles"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "NO-OLD-DOMAIN-index.html",
+      "area": "Canonicalization",
+      "expected": "No GitHub Pages canonical references",
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "NO-NOINDEX-index.html",
+      "area": "Indexability",
+      "expected": "No noindex/nofollow directive",
+      "actual": "<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<title>Al Kawkab Al Massi Doors | Door Supplier in Sharjah</title>\n<meta content=\"Al Kawkab Al Massi Doors supplies aluminium doors and gates, WPC, folding, hidden and sliding doors across Sharjah and the UAE. Browse samples and request a quote.\" name=\"description\"/>\n<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>\n<link href=\"https://alkawkabalmassidoors.com/\" rel=\"canonical\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Al Kawkab Al Massi Doors\" property=\"og:site_name\"/>\n<meta content=\"en_AE\" property=\"og:locale\"/>\n<meta content=\"Al Kawkab Al Massi Doors | Door Supplier in Sharjah\" property=\"og:title\"/>\n<meta content=\"Explore aluminium doors and gates, WPC, folding, hidden and sliding door samples from our Sharjah shop. Supply and installation across the UAE.\" property=\"og:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/\" property=\"og:url\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/banners/hero-cast-aluminum-door.jpg\" property=\"og:image\"/>\n<meta content=\"image/jpeg\" property=\"og:image:type\"/>\n<meta content=\"588\" property=\"og:image:width\"/>\n<meta content=\"1050\" property=\"og:image:height\"/>\n<meta content=\"Bronze cast aluminum double entry doors with slim vertical handles\" property=\"og:image:alt\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Al Kawkab Al Massi Doors | Door Supplier in Sharjah\" name=\"twitter:title\"/>\n<meta content=\"Explore aluminium doors and gates, WPC, folding, hidden and sliding door samples from our Sharjah shop. Supply and installation across the UAE.\" name=\"twitter:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/banners/hero-cast-aluminum-door.jpg\" name=\"twitter:image\"/>\n<meta content=\"Bronze cast aluminum double entry doors with slim vertical handles\" name=\"twitter:image:alt\"/>\n<meta content=\"#0f2a47\" name=\"theme-color\"/>\n<link href=\"favicon.ico\" rel=\"icon\" sizes=\"any\"/>\n<link href=\"assets/icons/apple-touch-icon.png\" rel=\"apple-touch-icon\"/>\n<link as=\"image\" fetchpriority=\"high\" href=\"assets/images/banners/hero-cast-aluminum-door.webp\" rel=\"preload\" type=\"image/webp\"/>\n<link href=\"css/style.css\" rel=\"stylesheet\"/>\n<link href=\"css/responsive.css\" rel=\"stylesheet\"/>\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"LocalBusiness\",\n      \"@id\": \"https://alkawkabalmassidoors.com/#business\",\n      \"name\": \"Al Kawkab Al Massi Doors\",\n      \"url\": \"https://alkawkabalmassidoors.com/\",\n      \"logo\": {\n        \"@type\": \"ImageObject\",\n        \"url\": \"https://alkawkabalmassidoors.com/assets/logo/al-kawkab-al-massi-logo.jpg\"\n      },\n      \"image\": \"https://alkawkabalmassidoors.com/assets/images/banners/hero-cast-aluminum-door.jpg\",\n      \"email\": \"shahryarrafaqat87@gmail.com\",\n      \"telephone\": \"+971582360038\",\n      \"address\": {\n        \"@type\": \"PostalAddress\",\n        \"addressLocality\": \"Sharjah\",\n        \"addressRegion\": \"Sharjah\",\n        \"addressCountry\": \"AE\"\n      },\n      \"areaServed\": {\n        \"@type\": \"Country\",\n        \"name\": \"United Arab Emirates\"\n      }\n    },\n    {\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://alkawkabalmassidoors.com/#website\",\n      \"url\": \"https://alkawkabalmassidoors.com/\",\n      \"name\": \"Al Kawkab Al Massi Doors\",\n      \"publisher\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/#business\"\n      },\n      \"inLanguage\": \"en\"\n    },\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://alkawkabalmassidoors.com/#webpage\",\n      \"url\": \"https://alkawkabalmassidoors.com/\",\n      \"name\": \"Al Kawkab Al Massi Doors | Door Supplier in Sharjah\",\n      \"description\": \"Al Kawkab Al Massi Doors supplies aluminium doors and gates, WPC, folding, hidden and sliding doors across Sharjah and the UAE. Browse samples and request a quote.\",\n      \"isPartOf\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/#website\"\n      },\n      \"about\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/#business\"\n      },\n      \"inLanguage\": \"en\"\n    }\n  ]\n}\n</script>\n<script defer=\"\" src=\"js/products.js\"></script>\n<script defer=\"\" src=\"js/main.js\"></script>\n</head>",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-JSON-index.html",
+      "area": "Structured data",
+      "expected": "One syntactically valid JSON-LD block",
+      "actual": "one JSON-LD script",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-IDS-UNIQUE-index.html",
+      "area": "Structured data",
+      "expected": "No duplicate @id nodes within a page",
+      "actual": [
+        "https://alkawkabalmassidoors.com/#business",
+        "https://alkawkabalmassidoors.com/#website",
+        "https://alkawkabalmassidoors.com/#webpage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-PAGE-TYPE-index.html",
+      "area": "Structured data",
+      "expected": "Page has relevant unique schema type",
+      "actual": [
+        "LocalBusiness",
+        "WebSite",
+        "WebPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-NO-OFFERS-index.html",
+      "area": "Structured data",
+      "expected": "No unverified Product/Offer/rating markup",
+      "actual": [
+        "LocalBusiness",
+        "WebSite",
+        "WebPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-ONE-LOCALBUSINESS",
+      "area": "Structured data",
+      "expected": "One LocalBusiness; no duplicate Organization node",
+      "actual": [
+        [
+          "https://alkawkabalmassidoors.com/#business",
+          "Al Kawkab Al Massi Doors",
+          {
+            "@type": "PostalAddress",
+            "addressLocality": "Sharjah",
+            "addressRegion": "Sharjah",
+            "addressCountry": "AE"
+          }
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "META-TITLE-about.html",
+      "area": "Metadata",
+      "expected": "One unique non-empty title",
+      "actual": "About Al Kawkab Al Massi Doors | Sharjah, UAE",
+      "status": "PASS"
+    },
+    {
+      "id": "META-DESC-about.html",
+      "area": "Metadata",
+      "expected": "One useful unique description under 180 characters",
+      "actual": "Learn about Al Kawkab Al Massi Doors, a Sharjah door supplier offering aluminium doors and gates, WPC, folding, hidden and sliding door samples across the UAE.",
+      "status": "PASS"
+    },
+    {
+      "id": "META-ROBOTS-about.html",
+      "area": "Indexability",
+      "expected": "index, follow, max-image-preview:large",
+      "actual": [
+        "index, follow, max-image-preview:large"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CANONICAL-about.html",
+      "area": "Canonicalization",
+      "expected": "https://alkawkabalmassidoors.com/about.html",
+      "actual": "https://alkawkabalmassidoors.com/about.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-URL-about.html",
+      "area": "Metadata",
+      "expected": "https://alkawkabalmassidoors.com/about.html",
+      "actual": "https://alkawkabalmassidoors.com/about.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-SOCIAL-about.html",
+      "area": "Metadata",
+      "expected": "Unique title/description/image and one canonical social URL",
+      "actual": {
+        "og:title": 1,
+        "og:description": 1,
+        "og:image": 1,
+        "og:url": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "TWITTER-about.html",
+      "area": "Metadata",
+      "expected": "summary_large_image plus title, description and image",
+      "actual": [
+        "summary_large_image",
+        "About Al Kawkab Al Massi Doors | Sharjah, UAE",
+        "Learn about our Sharjah shop and the aluminium, WPC, folding, hidden and sliding door samples available in our catalogue.",
+        "https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg",
+        "Cast aluminum double entry door sample from Al Kawkab Al Massi Doors"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "NO-OLD-DOMAIN-about.html",
+      "area": "Canonicalization",
+      "expected": "No GitHub Pages canonical references",
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "NO-NOINDEX-about.html",
+      "area": "Indexability",
+      "expected": "No noindex/nofollow directive",
+      "actual": "<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<title>About Al Kawkab Al Massi Doors | Sharjah, UAE</title>\n<meta content=\"Learn about Al Kawkab Al Massi Doors, a Sharjah door supplier offering aluminium doors and gates, WPC, folding, hidden and sliding door samples across the UAE.\" name=\"description\"/>\n<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>\n<link href=\"https://alkawkabalmassidoors.com/about.html\" rel=\"canonical\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Al Kawkab Al Massi Doors\" property=\"og:site_name\"/>\n<meta content=\"en_AE\" property=\"og:locale\"/>\n<meta content=\"About Al Kawkab Al Massi Doors | Sharjah, UAE\" property=\"og:title\"/>\n<meta content=\"Learn about our Sharjah shop and the aluminium, WPC, folding, hidden and sliding door samples available in our catalogue.\" property=\"og:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/about.html\" property=\"og:url\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg\" property=\"og:image\"/>\n<meta content=\"image/jpeg\" property=\"og:image:type\"/>\n<meta content=\"588\" property=\"og:image:width\"/>\n<meta content=\"1050\" property=\"og:image:height\"/>\n<meta content=\"Cast aluminum double entry door sample from Al Kawkab Al Massi Doors\" property=\"og:image:alt\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"About Al Kawkab Al Massi Doors | Sharjah, UAE\" name=\"twitter:title\"/>\n<meta content=\"Learn about our Sharjah shop and the aluminium, WPC, folding, hidden and sliding door samples available in our catalogue.\" name=\"twitter:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg\" name=\"twitter:image\"/>\n<meta content=\"Cast aluminum double entry door sample from Al Kawkab Al Massi Doors\" name=\"twitter:image:alt\"/>\n<meta content=\"#0f2a47\" name=\"theme-color\"/>\n<link href=\"favicon.ico\" rel=\"icon\" sizes=\"any\"/>\n<link href=\"assets/icons/apple-touch-icon.png\" rel=\"apple-touch-icon\"/>\n<link href=\"css/style.css\" rel=\"stylesheet\"/>\n<link href=\"css/responsive.css\" rel=\"stylesheet\"/>\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"AboutPage\",\n  \"@id\": \"https://alkawkabalmassidoors.com/about.html#webpage\",\n  \"url\": \"https://alkawkabalmassidoors.com/about.html\",\n  \"name\": \"About Al Kawkab Al Massi Doors | Sharjah, UAE\",\n  \"description\": \"Learn about Al Kawkab Al Massi Doors, a Sharjah door supplier offering aluminium doors and gates, WPC, folding, hidden and sliding door samples across the UAE.\",\n  \"isPartOf\": {\n    \"@id\": \"https://alkawkabalmassidoors.com/#website\"\n  },\n  \"about\": {\n    \"@id\": \"https://alkawkabalmassidoors.com/#business\"\n  },\n  \"inLanguage\": \"en\"\n}\n</script>\n<script defer=\"\" src=\"js/products.js\"></script>\n<script defer=\"\" src=\"js/main.js\"></script>\n</head>",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-JSON-about.html",
+      "area": "Structured data",
+      "expected": "One syntactically valid JSON-LD block",
+      "actual": "one JSON-LD script",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-IDS-UNIQUE-about.html",
+      "area": "Structured data",
+      "expected": "No duplicate @id nodes within a page",
+      "actual": [
+        "https://alkawkabalmassidoors.com/about.html#webpage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-PAGE-TYPE-about.html",
+      "area": "Structured data",
+      "expected": "Page has relevant unique schema type",
+      "actual": [
+        "AboutPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-NO-OFFERS-about.html",
+      "area": "Structured data",
+      "expected": "No unverified Product/Offer/rating markup",
+      "actual": [
+        "AboutPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "META-TITLE-doors.html",
+      "area": "Metadata",
+      "expected": "One unique non-empty title",
+      "actual": "Door Catalogue | Al Kawkab Al Massi Doors, Sharjah",
+      "status": "PASS"
+    },
+    {
+      "id": "META-DESC-doors.html",
+      "area": "Metadata",
+      "expected": "One useful unique description under 180 characters",
+      "actual": "Browse aluminium, WPC, gate, folding, hidden and sliding door samples in Sharjah. View AED prices and ask about supply and installation across the UAE.",
+      "status": "PASS"
+    },
+    {
+      "id": "META-ROBOTS-doors.html",
+      "area": "Indexability",
+      "expected": "index, follow, max-image-preview:large",
+      "actual": [
+        "index, follow, max-image-preview:large"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CANONICAL-doors.html",
+      "area": "Canonicalization",
+      "expected": "https://alkawkabalmassidoors.com/doors.html",
+      "actual": "https://alkawkabalmassidoors.com/doors.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-URL-doors.html",
+      "area": "Metadata",
+      "expected": "https://alkawkabalmassidoors.com/doors.html",
+      "actual": "https://alkawkabalmassidoors.com/doors.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-SOCIAL-doors.html",
+      "area": "Metadata",
+      "expected": "Unique title/description/image and one canonical social URL",
+      "actual": {
+        "og:title": 1,
+        "og:description": 1,
+        "og:image": 1,
+        "og:url": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "TWITTER-doors.html",
+      "area": "Metadata",
+      "expected": "summary_large_image plus title, description and image",
+      "actual": [
+        "summary_large_image",
+        "Door Catalogue | Al Kawkab Al Massi Doors, Sharjah",
+        "View nine door and gate samples, current AED prices, standard and custom sizes, and direct inquiry options.",
+        "https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg",
+        "Cast aluminum door sample in the Al Kawkab Al Massi Doors catalogue"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "NO-OLD-DOMAIN-doors.html",
+      "area": "Canonicalization",
+      "expected": "No GitHub Pages canonical references",
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "NO-NOINDEX-doors.html",
+      "area": "Indexability",
+      "expected": "No noindex/nofollow directive",
+      "actual": "<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<title>Door Catalogue | Al Kawkab Al Massi Doors, Sharjah</title>\n<meta content=\"Browse aluminium, WPC, gate, folding, hidden and sliding door samples in Sharjah. View AED prices and ask about supply and installation across the UAE.\" name=\"description\"/>\n<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>\n<link href=\"https://alkawkabalmassidoors.com/doors.html\" rel=\"canonical\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Al Kawkab Al Massi Doors\" property=\"og:site_name\"/>\n<meta content=\"en_AE\" property=\"og:locale\"/>\n<meta content=\"Door Catalogue | Al Kawkab Al Massi Doors, Sharjah\" property=\"og:title\"/>\n<meta content=\"View nine door and gate samples, current AED prices, standard and custom sizes, and direct inquiry options.\" property=\"og:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/doors.html\" property=\"og:url\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg\" property=\"og:image\"/>\n<meta content=\"image/jpeg\" property=\"og:image:type\"/>\n<meta content=\"588\" property=\"og:image:width\"/>\n<meta content=\"1050\" property=\"og:image:height\"/>\n<meta content=\"Cast aluminum door sample in the Al Kawkab Al Massi Doors catalogue\" property=\"og:image:alt\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Door Catalogue | Al Kawkab Al Massi Doors, Sharjah\" name=\"twitter:title\"/>\n<meta content=\"View nine door and gate samples, current AED prices, standard and custom sizes, and direct inquiry options.\" name=\"twitter:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/cast-aluminum-door.jpg\" name=\"twitter:image\"/>\n<meta content=\"Cast aluminum door sample in the Al Kawkab Al Massi Doors catalogue\" name=\"twitter:image:alt\"/>\n<meta content=\"#0f2a47\" name=\"theme-color\"/>\n<link href=\"favicon.ico\" rel=\"icon\" sizes=\"any\"/>\n<link href=\"assets/icons/apple-touch-icon.png\" rel=\"apple-touch-icon\"/>\n<link href=\"css/style.css\" rel=\"stylesheet\"/>\n<link href=\"css/responsive.css\" rel=\"stylesheet\"/>\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"CollectionPage\",\n      \"@id\": \"https://alkawkabalmassidoors.com/doors.html#webpage\",\n      \"url\": \"https://alkawkabalmassidoors.com/doors.html\",\n      \"name\": \"Door Catalogue | Al Kawkab Al Massi Doors, Sharjah\",\n      \"description\": \"Browse aluminium, WPC, gate, folding, hidden and sliding door samples in Sharjah. View AED prices and ask about supply and installation across the UAE.\",\n      \"isPartOf\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/#website\"\n      },\n      \"about\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/#business\"\n      },\n      \"mainEntity\": {\n        \"@id\": \"https://alkawkabalmassidoors.com/doors.html#catalogue\"\n      },\n      \"inLanguage\": \"en\"\n    },\n    {\n      \"@type\": \"ItemList\",\n      \"@id\": \"https://alkawkabalmassidoors.com/doors.html#catalogue\",\n      \"name\": \"Al Kawkab Al Massi Doors catalogue\",\n      \"itemListOrder\": \"https://schema.org/ItemListOrderAscending\",\n      \"numberOfItems\": 9,\n      \"itemListElement\": [\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 1,\n          \"name\": \"Cast Aluminum Door\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#cast-aluminum-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 2,\n          \"name\": \"Aluminum Main Gate\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#aluminum-main-gate\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 3,\n          \"name\": \"WPC Doors (Simple)\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#wpc-simple-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 4,\n          \"name\": \"WPC Doors (Long Sheet Both Sides)\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#wpc-long-sheet-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 5,\n          \"name\": \"Simple Aluminum Door\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#simple-aluminum-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 6,\n          \"name\": \"Folding Door\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#folding-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 7,\n          \"name\": \"Hidden Door\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#hidden-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 8,\n          \"name\": \"Sliding Door Single\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#sliding-single-door\"\n        },\n        {\n          \"@type\": \"ListItem\",\n          \"position\": 9,\n          \"name\": \"Sliding Door Double\",\n          \"url\": \"https://alkawkabalmassidoors.com/doors.html#sliding-double-door\"\n        }\n      ]\n    }\n  ]\n}\n</script>\n<script defer=\"\" src=\"js/products.js\"></script>\n<script defer=\"\" src=\"js/main.js\"></script>\n</head>",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-JSON-doors.html",
+      "area": "Structured data",
+      "expected": "One syntactically valid JSON-LD block",
+      "actual": "one JSON-LD script",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-IDS-UNIQUE-doors.html",
+      "area": "Structured data",
+      "expected": "No duplicate @id nodes within a page",
+      "actual": [
+        "https://alkawkabalmassidoors.com/doors.html#webpage",
+        "https://alkawkabalmassidoors.com/doors.html#catalogue"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-PAGE-TYPE-doors.html",
+      "area": "Structured data",
+      "expected": "Page has relevant unique schema type",
+      "actual": [
+        "CollectionPage",
+        "ItemList"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-NO-OFFERS-doors.html",
+      "area": "Structured data",
+      "expected": "No unverified Product/Offer/rating markup",
+      "actual": [
+        "CollectionPage",
+        "ItemList"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-CATALOGUE",
+      "area": "Structured data",
+      "expected": "ItemList mirrors the nine visible catalogue entries",
+      "actual": [
+        "Cast Aluminum Door",
+        "Aluminum Main Gate",
+        "WPC Doors (Simple)",
+        "WPC Doors (Long Sheet Both Sides)",
+        "Simple Aluminum Door",
+        "Folding Door",
+        "Hidden Door",
+        "Sliding Door Single",
+        "Sliding Door Double"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "META-TITLE-contact.html",
+      "area": "Metadata",
+      "expected": "One unique non-empty title",
+      "actual": "Contact Al Kawkab Al Massi Doors | Sharjah",
+      "status": "PASS"
+    },
+    {
+      "id": "META-DESC-contact.html",
+      "area": "Metadata",
+      "expected": "One useful unique description under 180 characters",
+      "actual": "Contact Al Kawkab Al Massi Doors in Sharjah about aluminium, WPC and other door samples. WhatsApp +971 58 236 0038 or prepare an inquiry online.",
+      "status": "PASS"
+    },
+    {
+      "id": "META-ROBOTS-contact.html",
+      "area": "Indexability",
+      "expected": "index, follow, max-image-preview:large",
+      "actual": [
+        "index, follow, max-image-preview:large"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CANONICAL-contact.html",
+      "area": "Canonicalization",
+      "expected": "https://alkawkabalmassidoors.com/contact.html",
+      "actual": "https://alkawkabalmassidoors.com/contact.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-URL-contact.html",
+      "area": "Metadata",
+      "expected": "https://alkawkabalmassidoors.com/contact.html",
+      "actual": "https://alkawkabalmassidoors.com/contact.html",
+      "status": "PASS"
+    },
+    {
+      "id": "OG-SOCIAL-contact.html",
+      "area": "Metadata",
+      "expected": "Unique title/description/image and one canonical social URL",
+      "actual": {
+        "og:title": 1,
+        "og:description": 1,
+        "og:image": 1,
+        "og:url": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "TWITTER-contact.html",
+      "area": "Metadata",
+      "expected": "summary_large_image plus title, description and image",
+      "actual": [
+        "summary_large_image",
+        "Contact Al Kawkab Al Massi Doors | Sharjah",
+        "Ask about door designs, standard and custom sizes, prices, and UAE-wide supply and installation.",
+        "https://alkawkabalmassidoors.com/assets/images/doors/aluminum-main-gate.jpg",
+        "Black aluminum main gate sample with gold-colored decorative details"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "NO-OLD-DOMAIN-contact.html",
+      "area": "Canonicalization",
+      "expected": "No GitHub Pages canonical references",
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "id": "NO-NOINDEX-contact.html",
+      "area": "Indexability",
+      "expected": "No noindex/nofollow directive",
+      "actual": "<head>\n<meta charset=\"utf-8\"/>\n<meta content=\"width=device-width, initial-scale=1\" name=\"viewport\"/>\n<title>Contact Al Kawkab Al Massi Doors | Sharjah</title>\n<meta content=\"Contact Al Kawkab Al Massi Doors in Sharjah about aluminium, WPC and other door samples. WhatsApp +971 58 236 0038 or prepare an inquiry online.\" name=\"description\"/>\n<meta content=\"index, follow, max-image-preview:large\" name=\"robots\"/>\n<link href=\"https://alkawkabalmassidoors.com/contact.html\" rel=\"canonical\"/>\n<meta content=\"website\" property=\"og:type\"/>\n<meta content=\"Al Kawkab Al Massi Doors\" property=\"og:site_name\"/>\n<meta content=\"en_AE\" property=\"og:locale\"/>\n<meta content=\"Contact Al Kawkab Al Massi Doors | Sharjah\" property=\"og:title\"/>\n<meta content=\"Ask about door designs, standard and custom sizes, prices, and UAE-wide supply and installation.\" property=\"og:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/contact.html\" property=\"og:url\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/aluminum-main-gate.jpg\" property=\"og:image\"/>\n<meta content=\"image/jpeg\" property=\"og:image:type\"/>\n<meta content=\"798\" property=\"og:image:width\"/>\n<meta content=\"720\" property=\"og:image:height\"/>\n<meta content=\"Black aluminum main gate sample with gold-colored decorative details\" property=\"og:image:alt\"/>\n<meta content=\"summary_large_image\" name=\"twitter:card\"/>\n<meta content=\"Contact Al Kawkab Al Massi Doors | Sharjah\" name=\"twitter:title\"/>\n<meta content=\"Ask about door designs, standard and custom sizes, prices, and UAE-wide supply and installation.\" name=\"twitter:description\"/>\n<meta content=\"https://alkawkabalmassidoors.com/assets/images/doors/aluminum-main-gate.jpg\" name=\"twitter:image\"/>\n<meta content=\"Black aluminum main gate sample with gold-colored decorative details\" name=\"twitter:image:alt\"/>\n<meta content=\"#0f2a47\" name=\"theme-color\"/>\n<link href=\"favicon.ico\" rel=\"icon\" sizes=\"any\"/>\n<link href=\"assets/icons/apple-touch-icon.png\" rel=\"apple-touch-icon\"/>\n<link href=\"css/style.css\" rel=\"stylesheet\"/>\n<link href=\"css/responsive.css\" rel=\"stylesheet\"/>\n<script type=\"application/ld+json\">\n{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ContactPage\",\n  \"@id\": \"https://alkawkabalmassidoors.com/contact.html#webpage\",\n  \"url\": \"https://alkawkabalmassidoors.com/contact.html\",\n  \"name\": \"Contact Al Kawkab Al Massi Doors | Sharjah\",\n  \"description\": \"Contact Al Kawkab Al Massi Doors in Sharjah about aluminium, WPC and other door samples. WhatsApp +971 58 236 0038 or prepare an inquiry online.\",\n  \"isPartOf\": {\n    \"@id\": \"https://alkawkabalmassidoors.com/#website\"\n  },\n  \"about\": {\n    \"@id\": \"https://alkawkabalmassidoors.com/#business\"\n  },\n  \"inLanguage\": \"en\"\n}\n</script>\n<script defer=\"\" src=\"js/products.js\"></script>\n<script defer=\"\" src=\"js/main.js\"></script>\n<script defer=\"\" src=\"js/contact.js\"></script>\n</head>",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-JSON-contact.html",
+      "area": "Structured data",
+      "expected": "One syntactically valid JSON-LD block",
+      "actual": "one JSON-LD script",
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-IDS-UNIQUE-contact.html",
+      "area": "Structured data",
+      "expected": "No duplicate @id nodes within a page",
+      "actual": [
+        "https://alkawkabalmassidoors.com/contact.html#webpage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-PAGE-TYPE-contact.html",
+      "area": "Structured data",
+      "expected": "Page has relevant unique schema type",
+      "actual": [
+        "ContactPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "SCHEMA-NO-OFFERS-contact.html",
+      "area": "Structured data",
+      "expected": "No unverified Product/Offer/rating markup",
+      "actual": [
+        "ContactPage"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "TITLES-UNIQUE",
+      "area": "Metadata",
+      "expected": "All four pages have distinct titles",
+      "actual": [
+        "Al Kawkab Al Massi Doors | Door Supplier in Sharjah",
+        "About Al Kawkab Al Massi Doors | Sharjah, UAE",
+        "Door Catalogue | Al Kawkab Al Massi Doors, Sharjah",
+        "Contact Al Kawkab Al Massi Doors | Sharjah"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "DESCRIPTIONS-UNIQUE",
+      "area": "Metadata",
+      "expected": "All four pages have distinct descriptions",
+      "actual": [
+        "Al Kawkab Al Massi Doors supplies aluminium doors and gates, WPC, folding, hidden and sliding doors across Sharjah and the UAE. Browse samples and request a quote.",
+        "Learn about Al Kawkab Al Massi Doors, a Sharjah door supplier offering aluminium doors and gates, WPC, folding, hidden and sliding door samples across the UAE.",
+        "Browse aluminium, WPC, gate, folding, hidden and sliding door samples in Sharjah. View AED prices and ask about supply and installation across the UAE.",
+        "Contact Al Kawkab Al Massi Doors in Sharjah about aluminium, WPC and other door samples. WhatsApp +971 58 236 0038 or prepare an inquiry online."
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "STATIC-CARDS-index.html",
+      "area": "JavaScript-independent content",
+      "expected": "5 cards match products.js",
+      "actual": [
+        {
+          "name": "Cast Aluminum Door",
+          "price": "AED 1,200 per square meter",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Aluminum Main Gate",
+          "price": "Price on request",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "WPC Doors (Simple)",
+          "price": "AED 1,200",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Hidden Door",
+          "price": "AED 2,500",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Sliding Door Double",
+          "price": "AED 3,000",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "STATIC-CARDS-doors.html",
+      "area": "JavaScript-independent content",
+      "expected": "9 cards match products.js",
+      "actual": [
+        {
+          "name": "Cast Aluminum Door",
+          "price": "AED 1,200 per square meter",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Aluminum Main Gate",
+          "price": "Price on request",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "WPC Doors (Simple)",
+          "price": "AED 1,200",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "WPC Doors (Long Sheet Both Sides)",
+          "price": "AED 1,300",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Simple Aluminum Door",
+          "price": "AED 900",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Folding Door",
+          "price": "AED 1,800",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Hidden Door",
+          "price": "AED 2,500",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Sliding Door Single",
+          "price": "AED 1,800",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        },
+        {
+          "name": "Sliding Door Double",
+          "price": "AED 3,000",
+          "size": "Size: Standard & Custom Sizes",
+          "image_and_webp": true,
+          "whatsapp_text_matches": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CATEGORY-GUIDE",
+      "area": "Content",
+      "expected": [
+        "Aluminium doors",
+        "Aluminium main gate",
+        "WPC doors",
+        "Folding door",
+        "Hidden door",
+        "Sliding doors"
+      ],
+      "actual": [
+        "Aluminium doors",
+        "Aluminium main gate",
+        "WPC doors",
+        "Folding door",
+        "Hidden door",
+        "Sliding doors"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CATEGORY-GUIDE-ANCHORS",
+      "area": "Internal links",
+      "expected": "All category links target existing product card IDs",
+      "actual": [
+        "#cast-aluminum-door",
+        "#aluminum-main-gate",
+        "#wpc-simple-door",
+        "#folding-door",
+        "#hidden-door",
+        "#sliding-single-door"
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "NOSCRIPT-index.html",
+      "area": "JavaScript-independent content",
+      "expected": "Catalogue text is not hidden behind JavaScript",
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "id": "NOSCRIPT-doors.html",
+      "area": "JavaScript-independent content",
+      "expected": "Catalogue text is not hidden behind JavaScript",
+      "actual": 9,
+      "status": "PASS"
+    },
+    {
+      "id": "INTERNAL-LINKS-ASSETS",
+      "area": "Broken links",
+      "expected": "179 local links, images and assets resolve",
+      "actual": "179 checked; none missing",
+      "status": "PASS"
+    },
+    {
+      "id": "CONTACT-EMAIL",
+      "area": "Business information",
+      "expected": "Official email remains unchanged",
+      "actual": "shahryarrafaqat87@gmail.com present",
+      "status": "PASS"
+    },
+    {
+      "id": "CONTACT-WHATSAPP",
+      "area": "Business information",
+      "expected": "WhatsApp link remains https://wa.me/971582360038",
+      "actual": "present on pages and in product JS",
+      "status": "PASS"
+    },
+    {
+      "id": "CNAME",
+      "area": "Deployment",
+      "expected": "Existing CNAME preserved",
+      "actual": "alkawkabalmassidoors.com",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-HTTP-index.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-STATIC-CARDS-index.html",
+      "area": "Browser rendering",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CANONICAL-index.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/",
+      "actual": "https://alkawkabalmassidoors.com/",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-HTTP-about.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-STATIC-CARDS-about.html",
+      "area": "Browser rendering",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CANONICAL-about.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/about.html",
+      "actual": "https://alkawkabalmassidoors.com/about.html",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-HTTP-doors.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-STATIC-CARDS-doors.html",
+      "area": "Browser rendering",
+      "expected": 9,
+      "actual": 9,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CANONICAL-doors.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/doors.html",
+      "actual": "https://alkawkabalmassidoors.com/doors.html",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-HTTP-contact.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-STATIC-CARDS-contact.html",
+      "area": "Browser rendering",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CANONICAL-contact.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/contact.html",
+      "actual": "https://alkawkabalmassidoors.com/contact.html",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-HERO-FULL",
+      "area": "Images",
+      "expected": "Original 588x1050 photo; contain; WebP source used",
+      "actual": {
+        "w": 588,
+        "h": 1050,
+        "fit": "contain",
+        "currentSrc": "http://127.0.0.1:8080/assets/images/banners/hero-cast-aluminum-door.webp"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CAPTION",
+      "area": "Images",
+      "expected": "Caption sits below image",
+      "actual": {
+        "position": "static",
+        "top": 800.984375,
+        "bottom": 788.1875
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-PRODUCT-IMAGES",
+      "area": "Images",
+      "expected": "All nine decode from WebP with original JPEG fallback available",
+      "actual": [
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-DIALOG",
+      "area": "Product interactions",
+      "expected": "Gate detail dialog works without inventing a price",
+      "actual": {
+        "visible": true,
+        "title": "Aluminum Main Gate",
+        "price": "Price on request",
+        "size": "Size: Standard & Custom Sizes",
+        "imageAlt": "Black double-leaf aluminum main gate with ornate gold-colored details at a cream-colored entrance",
+        "webp": "assets/images/doors/aluminum-main-gate-480w.webp 480w, assets/images/doors/aluminum-main-gate.webp 798w",
+        "quote": "contact.html"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-FORM-VALIDATION",
+      "area": "Contact form",
+      "expected": "Empty form is blocked with an error",
+      "actual": "Please correct 5 fields before preparing your inquiry.",
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-FORM-HANDOFF",
+      "area": "Contact form",
+      "expected": "Message is prepared, not sent, with WhatsApp/Gmail/email fallback",
+      "actual": {
+        "preview": "Hello, my name is SEO QA.\nI would like to inquire about Aluminum Main Gate.\n\nPhone: +971 58 236 0038\nEmail: qa@example.com\n\nMessage:\nPlease send details for a main gate. Size: 250 by 220 cm & finish: black.",
+        "status": "Your inquiry is ready. Open it in WhatsApp or Gmail and press Send there. You can also use your device email app. No message has been sent from this page yet.",
+        "whatsapp": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black.",
+        "gmail": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com&su=Door%20inquiry%20-%20Aluminum%20Main%20Gate&body=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black.",
+        "fallback": "mailto:shahryarrafaqat87@gmail.com?subject=Door%20inquiry%20-%20Aluminum%20Main%20Gate&body=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black."
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-320-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-320-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-320-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-320-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-375-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-375-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-375-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-375-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-425-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-425-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-425-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-425-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-768-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-768-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-768-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-768-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1024-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1024-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1024-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1024-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1366-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1366-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1366-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-MOBILE-1366-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-CONSOLE",
+      "area": "Runtime",
+      "expected": "No browser console/page errors",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "CHROMIUM-REQUESTS",
+      "area": "Runtime",
+      "expected": "No failed local network requests",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-HTTP-index.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-STATIC-CARDS-index.html",
+      "area": "Browser rendering",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CANONICAL-index.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/",
+      "actual": "https://alkawkabalmassidoors.com/",
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-HTTP-about.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-STATIC-CARDS-about.html",
+      "area": "Browser rendering",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CANONICAL-about.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/about.html",
+      "actual": "https://alkawkabalmassidoors.com/about.html",
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-HTTP-doors.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-STATIC-CARDS-doors.html",
+      "area": "Browser rendering",
+      "expected": 9,
+      "actual": 9,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CANONICAL-doors.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/doors.html",
+      "actual": "https://alkawkabalmassidoors.com/doors.html",
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-HTTP-contact.html",
+      "area": "Browser loading",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-STATIC-CARDS-contact.html",
+      "area": "Browser rendering",
+      "expected": 0,
+      "actual": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CANONICAL-contact.html",
+      "area": "Browser SEO",
+      "expected": "https://alkawkabalmassidoors.com/contact.html",
+      "actual": "https://alkawkabalmassidoors.com/contact.html",
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-HERO-FULL",
+      "area": "Images",
+      "expected": "Original 588x1050 photo; contain; WebP source used",
+      "actual": {
+        "w": 588,
+        "h": 1050,
+        "fit": "contain",
+        "currentSrc": "http://127.0.0.1:8080/assets/images/banners/hero-cast-aluminum-door.webp"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CAPTION",
+      "area": "Images",
+      "expected": "Caption sits below image",
+      "actual": {
+        "position": "static",
+        "top": 801,
+        "bottom": 788.1999969482422
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-PRODUCT-IMAGES",
+      "area": "Images",
+      "expected": "All nine decode from WebP with original JPEG fallback available",
+      "actual": [
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        },
+        {
+          "ok": true,
+          "webp": true
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-DIALOG",
+      "area": "Product interactions",
+      "expected": "Gate detail dialog works without inventing a price",
+      "actual": {
+        "visible": true,
+        "title": "Aluminum Main Gate",
+        "price": "Price on request",
+        "size": "Size: Standard & Custom Sizes",
+        "imageAlt": "Black double-leaf aluminum main gate with ornate gold-colored details at a cream-colored entrance",
+        "webp": "assets/images/doors/aluminum-main-gate-480w.webp 480w, assets/images/doors/aluminum-main-gate.webp 798w",
+        "quote": "contact.html"
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-FORM-VALIDATION",
+      "area": "Contact form",
+      "expected": "Empty form is blocked with an error",
+      "actual": "Please correct 5 fields before preparing your inquiry.",
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-FORM-HANDOFF",
+      "area": "Contact form",
+      "expected": "Message is prepared, not sent, with WhatsApp/Gmail/email fallback",
+      "actual": {
+        "preview": "Hello, my name is SEO QA.\nI would like to inquire about Aluminum Main Gate.\n\nPhone: +971 58 236 0038\nEmail: qa@example.com\n\nMessage:\nPlease send details for a main gate. Size: 250 by 220 cm & finish: black.",
+        "status": "Your inquiry is ready. Open it in WhatsApp or Gmail and press Send there. You can also use your device email app. No message has been sent from this page yet.",
+        "whatsapp": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black.",
+        "gmail": "https://mail.google.com/mail/?view=cm&fs=1&to=shahryarrafaqat87%40gmail.com&su=Door%20inquiry%20-%20Aluminum%20Main%20Gate&body=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black.",
+        "fallback": "mailto:shahryarrafaqat87@gmail.com?subject=Door%20inquiry%20-%20Aluminum%20Main%20Gate&body=Hello%2C%20my%20name%20is%20SEO%20QA.%0AI%20would%20like%20to%20inquire%20about%20Aluminum%20Main%20Gate.%0A%0APhone%3A%20%2B971%2058%20236%200038%0AEmail%3A%20qa%40example.com%0A%0AMessage%3A%0APlease%20send%20details%20for%20a%20main%20gate.%20Size%3A%20250%20by%20220%20cm%20%26%20finish%3A%20black."
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-320-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-320-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-320-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-320-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 320px",
+      "actual": 320,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-375-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-375-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-375-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-375-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 375px",
+      "actual": 375,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-425-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-425-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-425-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-425-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 425px",
+      "actual": 425,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-768-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-768-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-768-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-768-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 768px",
+      "actual": 768,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1024-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1024-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1024-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1024-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1024px",
+      "actual": 1024,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1366-index.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1366-about.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1366-doors.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-MOBILE-1366-contact.html",
+      "area": "Responsive layout",
+      "expected": "No horizontal overflow at 1366px",
+      "actual": 1366,
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-CONSOLE",
+      "area": "Runtime",
+      "expected": "No browser console/page errors",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "FIREFOX-REQUESTS",
+      "area": "Runtime",
+      "expected": "No failed local network requests",
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "id": "NOJS-index.html",
+      "area": "JavaScript-independent content",
+      "expected": "HTTP 200 and 5 visible cards with product names/prices",
+      "actual": {
+        "status": 200,
+        "cards": 5,
+        "containsPrices": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "NOJS-doors.html",
+      "area": "JavaScript-independent content",
+      "expected": "HTTP 200 and 9 visible cards with product names/prices",
+      "actual": {
+        "status": 200,
+        "cards": 9,
+        "containsPrices": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "GOOGLEBOT-UA-robots.txt",
+      "area": "Crawler access",
+      "expected": "HTTP 200 for Googlebot user-agent string",
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "GOOGLEBOT-UA-sitemap.xml",
+      "area": "Crawler access",
+      "expected": "HTTP 200 for Googlebot user-agent string",
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "GOOGLEBOT-UA-doors.html",
+      "area": "Crawler access",
+      "expected": "HTTP 200 for Googlebot user-agent string",
+      "actual": 200,
+      "status": "PASS"
+    }
+  ]
+}
